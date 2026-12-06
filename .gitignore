@@ -6,3 +6,4 @@ xcuserdata/
 .venv/
 tools/audio/models/
 tools/audio/out/
+__pycache__/
