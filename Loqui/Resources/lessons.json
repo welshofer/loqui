@@ -1,0 +1,374 @@
+[
+{
+ "id": 1, "title": "Hello!", "latin": "Salvē!", "symbol": "hand.wave.fill",
+ "summary": "Greet people, ask how they are, and start hearing the sounds of Latin.",
+ "sections": [
+  {"heading": "Welcome to Latin", "body": "Latin was spoken for more than a thousand years, from Roman farmers and soldiers to Cicero in the Senate, and it was spoken in schools and churches long after that. In this course you'll learn to **say** it as well as read it.\n\nEach lesson has notes like these, a list of words and example sentences. Tap the speaker on anything to hear it, and press **Start practice** when you're ready."},
+  {"heading": "The sounds of Latin", "body": "Latin spelling is phonetic: each letter has one sound, and every letter is pronounced.\n\n• **Vowels** are pure, as in Italian or Spanish. A **macron** (ā, ē, ī, ō, ū) marks a long vowel, which you hold about twice as long.\n• **c** is always hard like *k*: *Cicerō* = KEE-ke-roh.\n• **v** sounds like English *w*: *valē* = WAH-lay.\n• **ae** rhymes with *eye*, and **au** sounds like *ow*.\n\nThis is the **Classical** pronunciation, as Cicero spoke. You can switch to **Ecclesiastical** (Church) Latin in Settings."},
+  {"heading": "Talking to one person or several", "body": "Latin greetings change depending on how many people you're talking to:\n\n• *Salvē!* — hello, to one person. *Salvēte!* — hello, to several.\n• *Valē!* — goodbye, to one person. *Valēte!* — goodbye, to several.\n\nBoth are really commands: *salvē* means “be well!” and *valē* means “be strong!”"},
+  {"heading": "How are you?", "body": "*Quid agis?* literally means “What are you doing?”, but it's how Romans asked “How are you?” Typical answers:\n\n• *Bene, grātiās.* — Well, thanks.\n• *Optimē!* — Excellent!\n• *Nōn male.* — Not bad.\n• *Male.* — Badly."}
+ ],
+ "sentences": [
+  {"la": "Salvē! Quid agis?", "en": "Hello! How are you?"},
+  {"la": "Bene, grātiās. Et tū?", "en": "Well, thanks. And you?"},
+  {"la": "Nōn male, grātiās.", "en": "Not bad, thanks."},
+  {"la": "Optimē! Valē!", "en": "Excellent! Goodbye!"},
+  {"la": "Salvēte, amīcī!", "en": "Hello, friends!"}
+ ]
+},
+{
+ "id": 2, "title": "Who Are You?", "latin": "Quis es?", "symbol": "person.crop.circle.fill",
+ "summary": "Introduce yourself with the verb “to be”, and meet a few people.",
+ "sections": [
+  {"heading": "The verb “to be”", "body": "*Sum* (I am) is the most common verb in Latin, and it's irregular, so it's worth memorizing now.\n\nThe ending of a Latin verb tells you **who** is doing it, so *ego* (I) and *tū* (you) are optional and are used mainly for emphasis: *sum* already means “I am”.", "tables": [{"kind": "verb", "word": "sum", "tenses": ["present"]}]},
+  {"heading": "No “a” or “the”", "body": "Latin has no articles. *Magister* can mean “teacher”, “a teacher” or “the teacher”; context decides.\n\n• *Ego sum discipulus.* — I am a student.\n• *Ubi est magistra?* — Where is the teacher?"},
+  {"heading": "My name is…", "body": "To give your name, say *Mihi nōmen est …*, literally “To me the name is …”.\n\n• *Mihi nōmen est Mārcus.* — My name is Marcus.\n• *Quid tibi nōmen est?* — What's your name?\n\nNotice that many nouns have a masculine and a feminine form: *discipulus / discipula*, *amīcus / amīca*, *magister / magistra*."}
+ ],
+ "sentences": [
+  {"la": "Ego sum Mārcus.", "en": "I am Marcus."},
+  {"la": "Quis es tū?", "en": "Who are you?"},
+  {"la": "Mihi nōmen est Iūlia.", "en": "My name is Julia."},
+  {"la": "Ubi est magister?", "en": "Where is the teacher?"},
+  {"la": "Magistra hīc est.", "en": "The teacher is here."},
+  {"la": "Tū es amīcus.", "en": "You are a friend."},
+  {"la": "Ego etiam discipula sum.", "en": "I am also a student."}
+ ],
+ "drills": [{"type": "verb", "words": ["sum"], "tenses": ["present"]}]
+},
+{
+ "id": 3, "title": "First Declension", "latin": "Puella et nauta", "symbol": "leaf.fill",
+ "summary": "Nouns in -a, singular and plural, and saying what something is.",
+ "sections": [
+  {"heading": "Nouns change their endings", "body": "Latin nouns change their endings to show their role in a sentence. These patterns are called **declensions**, and there are five of them.\n\nThe **first declension** is made up of nouns ending in **-a**. In this lesson we use just the **nominative**, the form for the subject of a sentence.\n\n• Singular: *puella* — a girl\n• Plural: *puellae* — girls", "tables": [{"kind": "custom", "title": "First declension — nominative", "columns": ["Singular", "Plural"], "rows": [["girl", "puella", "puellae"], ["road", "via", "viae"], ["sailor", "nauta", "nautae"]]}]},
+  {"heading": "Gender", "body": "Every Latin noun is masculine, feminine or neuter. First-declension nouns are almost all **feminine**, but a few that name men's jobs are **masculine**: *nauta* (sailor), *agricola* (farmer), *poēta* (poet)."},
+  {"heading": "est and sunt", "body": "*Est* means “is” and *sunt* means “are”. The verb often comes last:\n\n• *Puella est agricola.* — The girl is a farmer.\n• *Puellae sunt amīcae.* — The girls are friends."}
+ ],
+ "sentences": [
+  {"la": "Fēmina est agricola.", "en": "The woman is a farmer."},
+  {"la": "Puellae sunt amīcae.", "en": "The girls are friends."},
+  {"la": "Nauta et poēta sunt amīcī.", "en": "The sailor and the poet are friends."},
+  {"la": "Italia est patria.", "en": "Italy is the fatherland."},
+  {"la": "Ubi est aqua?", "en": "Where is the water?"},
+  {"la": "Vīta est fābula.", "en": "Life is a story."},
+  {"la": "Sicilia est īnsula.", "en": "Sicily is an island."}
+ ],
+ "drills": [{"type": "noun", "decl": [1], "cases": ["nom"]}]
+},
+{
+ "id": 4, "title": "Verbs of Action", "latin": "Ambulō et cantō", "symbol": "figure.walk",
+ "summary": "First-conjugation verbs in the present tense: I walk, you sing, they work.",
+ "sections": [
+  {"heading": "Personal endings", "body": "A Latin verb has six forms in each tense, one for each person. The ending tells you who's acting:", "tables": [{"kind": "endings", "title": "personal"}]},
+  {"heading": "The first conjugation", "body": "Verbs whose infinitive ends in **-āre** belong to the **first conjugation**. Take off *-re* to get the stem (*amā-*) and add the endings. In the first person singular the *ā* disappears: *amō*.", "tables": [{"kind": "verb", "word": "amo", "tenses": ["present"]}]},
+  {"heading": "One tense, three meanings", "body": "The Latin present covers all of English's present tenses: *cantat* can mean “she sings”, “she is singing” or “she does sing”.\n\nTo make a verb negative, put **nōn** in front of it: *Nōn labōrō.* — I'm not working.\n\nIn Latin the verb usually comes **last**: *Agricola semper labōrat.* — The farmer always works."}
+ ],
+ "sentences": [
+  {"la": "Puella cantat.", "en": "The girl sings."},
+  {"la": "Nautae nāvigant.", "en": "The sailors sail."},
+  {"la": "Ambulō et cantō.", "en": "I walk and sing."},
+  {"la": "Agricola semper labōrat.", "en": "The farmer always works."},
+  {"la": "Nunc ambulāmus.", "en": "Now we are walking."},
+  {"la": "Ubi habitātis?", "en": "Where do you all live?"},
+  {"la": "Fēminae saepe cantant.", "en": "The women often sing."}
+ ],
+ "drills": [{"type": "verb", "conj": ["1"], "tenses": ["present"]}]
+},
+{
+ "id": 5, "title": "The Direct Object", "latin": "Puella rosam portat", "symbol": "scope",
+ "summary": "The accusative case: who or what receives the action, and free word order.",
+ "sections": [
+  {"heading": "The accusative case", "body": "The **accusative** marks the direct object, the thing the action is done to. In the first declension it ends in **-am** (singular) and **-ās** (plural).\n\n• *Puella rosam portat.* — The girl carries **a rose**.\n• *Agricola terrās amat.* — The farmer loves **the lands**."},
+  {"heading": "Word order is free", "body": "Because the endings show who's doing what, Latin can arrange words for emphasis. These all mean “The girl loves the poet”:\n\n• *Puella poētam amat.*\n• *Poētam puella amat.* (stresses *the poet*)\n• *Amat puella poētam.*\n\nThe usual order is **subject, object, verb**.", "tables": [{"kind": "noun", "word": "puella"}]},
+  {"heading": "Joining words: et, sed, -que", "body": "• *et* — and\n• *sed* — but\n• *-que* — “and”, attached to the end of the second word: *stellae lūnaque* = “the stars and the moon”.\n\nAsk “why?” with **cūr**, and answer with **quod** (because)."}
+ ],
+ "sentences": [
+  {"la": "Puella rosam portat.", "en": "The girl carries a rose."},
+  {"la": "Agricola terram amat.", "en": "The farmer loves the land."},
+  {"la": "Poēta fābulam nārrat.", "en": "The poet tells a story."},
+  {"la": "Nautae pecūniam servant.", "en": "The sailors save money."},
+  {"la": "Fēmina cēnam parat.", "en": "The woman prepares dinner."},
+  {"la": "Cūr puellae lūnam spectant?", "en": "Why do the girls look at the moon?"},
+  {"la": "Stellās lūnamque spectō.", "en": "I look at the stars and the moon."},
+  {"la": "Agricola epistulam exspectat.", "en": "The farmer is waiting for a letter."}
+ ],
+ "drills": [{"type": "noun", "decl": [1], "cases": ["nom", "acc"]}, {"type": "verb", "conj": ["1"], "tenses": ["present"]}]
+},
+{
+ "id": 6, "title": "Second Declension", "latin": "Servus et dominus", "symbol": "shield.fill",
+ "summary": "Masculine nouns in -us and -er, and neuter nouns in -um.",
+ "sections": [
+  {"heading": "Masculine nouns", "body": "Second-declension nouns have a genitive in **-ī**. Most of them are masculine and end in **-us**: *servus, dominus, equus*. Some end in **-er**: *puer* (boy), *ager* (field), and *vir* (man) ends in *-ir*.\n\nThe dictionary form *ager, agrī* shows that the *e* drops out of the stem. *Puer, puerī* keeps it.", "tables": [{"kind": "noun", "word": "servus"}, {"kind": "noun", "word": "ager"}]},
+  {"heading": "Neuter nouns", "body": "Neuter nouns end in **-um**. One rule holds in every declension: for neuters, the **nominative and accusative are the same**, and the plural ends in **-a**.\n\n• *Bellum est malum.* — War is evil.\n• *Dōna portant.* — They carry gifts.", "tables": [{"kind": "noun", "word": "bellum"}]}
+ ],
+ "sentences": [
+  {"la": "Dominus servum vocat.", "en": "The master calls the slave."},
+  {"la": "Puer equum amat.", "en": "The boy loves the horse."},
+  {"la": "Virī agrōs servant.", "en": "The men protect the fields."},
+  {"la": "Fīlius et fīlia librōs portant.", "en": "The son and the daughter carry books."},
+  {"la": "Populus bellum nōn amat.", "en": "The people do not love war."},
+  {"la": "Amīcī dōna portant.", "en": "The friends carry gifts."},
+  {"la": "Puerī templum spectant.", "en": "The boys look at the temple."}
+ ],
+ "drills": [{"type": "noun", "decl": [2], "cases": ["nom", "acc"]}]
+},
+{
+ "id": 7, "title": "Second Conjugation", "latin": "Videō et rīdeō", "symbol": "eye.fill",
+ "summary": "Verbs in -ēre: see, have, teach, laugh.",
+ "sections": [
+  {"heading": "Verbs in -ēre", "body": "The **second conjugation** has infinitives in **-ēre** with a long *ē*: *vidēre* (to see), *habēre* (to have). It conjugates just like the first, but with *ē* where the first has *ā*.\n\nOne difference: the first person keeps the *e*: *videō*, *habeō*, *moneō*.", "tables": [{"kind": "verb", "word": "moneo", "tenses": ["present"]}]},
+  {"heading": "First and second side by side", "body": "Compare the two patterns:", "tables": [{"kind": "custom", "title": "Present tense", "columns": ["1st (amāre)", "2nd (vidēre)"], "rows": [["I", "amō", "videō"], ["you", "amās", "vidēs"], ["he/she/it", "amat", "videt"], ["we", "amāmus", "vidēmus"], ["you (pl.)", "amātis", "vidētis"], ["they", "amant", "vident"]]}]},
+  {"heading": "Must and ought", "body": "*Dēbeō* + infinitive means “I must” or “I ought to”: *Labōrāre dēbeō.* — I must work. *Valdē* (very much) makes a verb stronger: *Valdē timeō!* — I'm very afraid!"}
+ ],
+ "sentences": [
+  {"la": "Videō puellam.", "en": "I see the girl."},
+  {"la": "Magister discipulōs docet.", "en": "The teacher teaches the students."},
+  {"la": "Servī dominum timent.", "en": "The slaves fear the master."},
+  {"la": "Puer librum habet.", "en": "The boy has a book."},
+  {"la": "Cūr rīdētis?", "en": "Why are you laughing?"},
+  {"la": "Fīlia nōn respondet.", "en": "The daughter does not answer."},
+  {"la": "Labōrāre dēbeō.", "en": "I must work."}
+ ],
+ "drills": [{"type": "verb", "conj": ["2"], "tenses": ["present"]}, {"type": "verb", "conj": ["1", "2"], "tenses": ["present"]}]
+},
+{
+ "id": 8, "title": "Adjectives", "latin": "Bonus, bona, bonum", "symbol": "paintbrush.fill",
+ "summary": "Describe things: adjectives agree with their nouns.",
+ "sections": [
+  {"heading": "Agreement", "body": "A Latin adjective **agrees** with its noun in gender, number and case. Adjectives like *bonus* have masculine (2nd declension), feminine (1st) and neuter (2nd) forms:\n\n• *servus bonus* — a good slave\n• *puella bona* — a good girl\n• *dōnum bonum* — a good gift", "tables": [{"kind": "adj", "word": "bonus"}]},
+  {"heading": "Agreement isn't rhyming", "body": "Adjectives agree in gender, not necessarily in ending. *Agricola* is masculine, so it's *agricola bonus*, a good farmer.\n\nSome adjectives end in **-er**, like *miser, misera, miserum* and *pulcher, pulchra, pulchrum*.", "tables": [{"kind": "adj", "word": "pulcher"}]},
+  {"heading": "Position and possessives", "body": "Adjectives usually **follow** the noun, but adjectives of size and quantity often come first: *magnum oppidum*, *multī amīcī*.\n\nPossessives are adjectives too: *meus* (my), *tuus* (your), *noster* (our), *vester* (your, plural). *Fīlia mea* — my daughter."}
+ ],
+ "sentences": [
+  {"la": "Puella bona est.", "en": "The girl is good."},
+  {"la": "Magnum oppidum videō.", "en": "I see a big town."},
+  {"la": "Agricola miser multōs equōs nōn habet.", "en": "The poor farmer does not have many horses."},
+  {"la": "Fīlia mea pulchra est.", "en": "My daughter is beautiful."},
+  {"la": "Populus Rōmānus līber est.", "en": "The Roman people are free."},
+  {"la": "Longam fābulam nārrās.", "en": "You tell a long story."},
+  {"la": "Nostrī amīcī laetī sunt.", "en": "Our friends are happy."}
+ ],
+ "drills": [{"type": "adj", "cases": ["nom", "acc"]}, {"type": "noun", "decl": [1, 2], "cases": ["nom", "acc"]}]
+},
+{
+ "id": 9, "title": "Of and To", "latin": "Genetīvus et datīvus", "symbol": "gift.fill",
+ "summary": "The genitive (of, ’s) and the dative (to, for): giving, showing, telling.",
+ "sections": [
+  {"heading": "The genitive: of", "body": "The **genitive** shows possession or relation, like English *of* or *’s*. It usually follows its noun:\n\n• *fīlia agricolae* — the farmer's daughter\n• *glōria Rōmae* — the glory of Rome\n\n1st declension: **-ae / -ārum**. 2nd: **-ī / -ōrum**."},
+  {"heading": "The dative: to, for", "body": "The **dative** is the indirect object, the person something is given, shown or told *to*:\n\n• *Puella poētae rosam dat.* — The girl gives the poet a rose.\n• *Magister discipulīs fābulam nārrat.* — The teacher tells the students a story.\n\n1st declension: **-ae / -īs**. 2nd: **-ō / -īs**.\n\nSome verbs take the dative where English uses a direct object: *Puerō crēdō.* — I believe the boy.", "tables": [{"kind": "endings", "title": "first-second"}, {"kind": "noun", "word": "dominus"}]}
+ ],
+ "sentences": [
+  {"la": "Puella poētae rosam dat.", "en": "The girl gives a rose to the poet."},
+  {"la": "Fīlia agricolae cēnam parat.", "en": "The farmer's daughter prepares dinner."},
+  {"la": "Rēgīna populō pecūniam dat.", "en": "The queen gives money to the people."},
+  {"la": "Glōria Rōmae magna est.", "en": "The glory of Rome is great."},
+  {"la": "Magister discipulīs fābulam nārrat.", "en": "The teacher tells the students a story."},
+  {"la": "Dominus servīs cibum et vīnum dat.", "en": "The master gives food and wine to the slaves."},
+  {"la": "Puerō nōn crēdō.", "en": "I do not believe the boy."},
+  {"la": "Viam amīcīs mōnstrō.", "en": "I show the way to the friends."}
+ ],
+ "drills": [{"type": "noun", "decl": [1, 2], "cases": ["gen", "dat"]}]
+},
+{
+ "id": 10, "title": "Where and With", "latin": "In hortō", "symbol": "location.fill",
+ "summary": "The ablative case and prepositions: in, with, from, to, about.",
+ "sections": [
+  {"heading": "The ablative", "body": "The **ablative** covers ideas English expresses with *by, with, from* and *in*. 1st declension: **-ā / -īs**; 2nd: **-ō / -īs**.\n\n• **Place where:** *in hortō* — in the garden\n• **Company:** *cum amīcīs* — with friends\n• **Separation:** *ex īnsulā* — out of the island\n• **Means:** *gladiō pugnat* — he fights with a sword (no preposition!)"},
+  {"heading": "Prepositions and their cases", "body": "Each preposition takes a particular case. **In** takes two: the accusative for motion *into* and the ablative for position *in*:\n\n• *in hortum currit* — he runs **into** the garden\n• *in hortō ambulat* — he walks **in** the garden", "tables": [{"kind": "custom", "title": "Prepositions", "columns": ["Case", "Meaning"], "rows": [["ad", "acc.", "to, toward"], ["per", "acc.", "through"], ["post", "acc.", "after, behind"], ["ante", "acc.", "before"], ["inter", "acc.", "between"], ["cum", "abl.", "with"], ["sine", "abl.", "without"], ["ē, ex", "abl.", "out of"], ["ā, ab", "abl.", "from"], ["dē", "abl.", "about; down from"], ["prō", "abl.", "for"], ["in", "acc. / abl.", "into / in"]]}]},
+  {"heading": "The vocative", "body": "When you speak **to** someone, use the vocative. It's the same as the nominative, except that nouns in **-us** change to **-e**, and names in **-ius** change to **-ī**: *Salvē, Mārce!* *Valē, Cornēlī!* *Venī, amīce!*"}
+ ],
+ "sentences": [
+  {"la": "Puer in hortō ambulat.", "en": "The boy walks in the garden."},
+  {"la": "Cum amīcīs ambulō.", "en": "I walk with friends."},
+  {"la": "Discipulī ad lūdum ambulant.", "en": "The students walk to school."},
+  {"la": "Nautae ex īnsulā nāvigant.", "en": "The sailors sail from the island."},
+  {"la": "Sine aquā vīta nōn est.", "en": "Without water there is no life."},
+  {"la": "Magister dē bellō nārrat.", "en": "The teacher tells about the war."},
+  {"la": "Post cēnam in forō ambulāmus.", "en": "After dinner we walk in the forum."},
+  {"la": "Fēmina prō patriā pugnat.", "en": "The woman fights for her country."}
+ ],
+ "drills": [{"type": "noun", "decl": [1, 2], "cases": ["abl", "acc"]}]
+},
+{
+ "id": 11, "title": "Third & Fourth Conjugations", "latin": "Scrībō, capiō, audiō", "symbol": "pencil",
+ "summary": "The remaining verb families: write, take, hear, come.",
+ "sections": [
+  {"heading": "Third conjugation: -ere", "body": "Watch the macron! *vidēre* (long ē) is 2nd conjugation, but *dūcere* (short e) is **3rd**. In the 3rd conjugation the stem vowel weakens to **-i-** and **-u-**:\n\n*dūcō, dūcis, dūcit, dūcimus, dūcitis, dūcunt*", "tables": [{"kind": "verb", "word": "duco", "tenses": ["present"]}]},
+  {"heading": "Third -iō and fourth conjugation", "body": "A few 3rd-conjugation verbs keep an **i** in some forms: *capiō, capis, capit … capiunt*. The **4th conjugation** has infinitives in **-īre** and keeps a long *ī*: *audiō, audīs, audit … audiunt*.", "tables": [{"kind": "verb", "word": "capio", "tenses": ["present"]}, {"kind": "verb", "word": "audio", "tenses": ["present"]}]},
+  {"heading": "Asking what someone is doing", "body": "*Quid agis?* (lesson 1) uses *agō*, a 3rd-conjugation verb. *Quid facis?* — What are you making/doing? *Quid dīcis?* — What are you saying?"}
+ ],
+ "sentences": [
+  {"la": "Epistulam scrībō.", "en": "I am writing a letter."},
+  {"la": "Magister librum legit.", "en": "The teacher reads a book."},
+  {"la": "Puerī in hortum currunt.", "en": "The boys run into the garden."},
+  {"la": "Quid dīcis?", "en": "What are you saying?"},
+  {"la": "Amīcī veniunt!", "en": "The friends are coming!"},
+  {"la": "Puella dormit.", "en": "The girl is sleeping."},
+  {"la": "Nautae aquam bibunt.", "en": "The sailors drink water."},
+  {"la": "Quid facitis?", "en": "What are you doing?"},
+  {"la": "Fābulam audīmus.", "en": "We hear a story."}
+ ],
+ "drills": [{"type": "verb", "conj": ["3", "3io", "4"], "tenses": ["present"]}]
+},
+{
+ "id": 12, "title": "Third Declension", "latin": "Rēx, lēx, homō", "symbol": "crown.fill",
+ "summary": "The biggest noun family: king, law, father, city, sea, night.",
+ "sections": [
+  {"heading": "Learn the genitive", "body": "Third-declension nominatives come in many shapes (*rēx, homō, corpus, urbs*), but the **genitive always ends in -is**. Drop the *-is* to find the stem, which all the other forms are built on:\n\n• *rēx, rēgis* → *rēg-* → *rēgem, rēgēs*\n• *homō, hominis* → *homin-* → *hominem*", "tables": [{"kind": "noun", "word": "rex"}]},
+  {"heading": "Neuters", "body": "Third-declension neuters follow the neuter rule: nominative = accusative, plural in **-a**: *corpus, corpora*; *tempus, tempora*.", "tables": [{"kind": "noun", "word": "corpus"}]},
+  {"heading": "i-stems", "body": "Some nouns have an extra **i**. Their genitive plural ends in **-ium** (*cīvium, urbium, noctium*). Neuters in *-e, -al, -ar* also have ablative **-ī** and plural **-ia**: *mare, marī, maria*.", "tables": [{"kind": "noun", "word": "civis"}, {"kind": "noun", "word": "mare"}]}
+ ],
+ "sentences": [
+  {"la": "Rēx lēgēs scrībit.", "en": "The king writes laws."},
+  {"la": "Pater et māter in urbe habitant.", "en": "Father and mother live in the city."},
+  {"la": "Canis nocte dormit.", "en": "The dog sleeps at night."},
+  {"la": "Mīlitēs prō pāce pugnant.", "en": "The soldiers fight for peace."},
+  {"la": "Frāter et soror mare spectant.", "en": "The brother and sister look at the sea."},
+  {"la": "Tempus fugit.", "en": "Time flies."},
+  {"la": "Vōcem patris audiō.", "en": "I hear the father's voice."},
+  {"la": "Mōns magnus est.", "en": "The mountain is big."}
+ ],
+ "drills": [{"type": "noun", "decl": [3]}]
+},
+{
+ "id": 13, "title": "Past and Future", "latin": "Erat et erit", "symbol": "clock.fill",
+ "summary": "The imperfect (was doing) and future (will do), plus third-declension adjectives.",
+ "sections": [
+  {"heading": "The imperfect: was …ing, used to", "body": "The **imperfect** describes an action that was ongoing or repeated in the past. Its sign is **-ba-**: *amābam* (I was loving), *vidēbāmus* (we used to see). The 3rd and 4th conjugations add *-ē-*: *dūcēbam, audiēbam*.\n\nThe imperfect of *sum* is *eram, erās, erat…*", "tables": [{"kind": "verb", "word": "amo", "tenses": ["imperfect", "future"]}]},
+  {"heading": "The future: will", "body": "1st and 2nd conjugations: **-bō, -bis, -bit, -bimus, -bitis, -bunt** — *amābō*, *vidēbit*.\n\n3rd and 4th: **-am, -ēs, -et, -ēmus, -ētis, -ent** — *dūcam, dūcēs*; *audiam, audiet*. Careful: *dūcet* is “he **will** lead”, while *dūcit* is “he leads”.\n\nThe future of *sum* is *erō, eris, erit…*", "tables": [{"kind": "verb", "word": "duco", "tenses": ["imperfect", "future"]}, {"kind": "verb", "word": "sum", "tenses": ["imperfect", "future"]}]},
+  {"heading": "Third-declension adjectives", "body": "Adjectives like *fortis, forte* (brave) use third-declension endings with an **i**: ablative *fortī*, genitive plural *fortium*, neuter plural *fortia*. Some have one form for all genders (*fēlīx*), and some have three (*ācer, ācris, ācre*).", "tables": [{"kind": "adj", "word": "fortis"}]}
+ ],
+ "sentences": [
+  {"la": "Ōlim rēx in urbe habitābat.", "en": "Once a king lived in the city."},
+  {"la": "Puerī in hortō currēbant.", "en": "The boys were running in the garden."},
+  {"la": "Mox ad urbem ambulābimus.", "en": "Soon we will walk to the city."},
+  {"la": "Mīlitēs fortēs erant.", "en": "The soldiers were brave."},
+  {"la": "Omnēs amīcī venient.", "en": "All the friends will come."},
+  {"la": "Tum fābulam trīstem audiēbāmus.", "en": "Then we were listening to a sad story."},
+  {"la": "Fēmina fēlīx erit.", "en": "The woman will be happy."},
+  {"la": "Numquam rīdēbat.", "en": "He never used to laugh."}
+ ],
+ "drills": [{"type": "verb", "tenses": ["imperfect", "future"]}, {"type": "adj", "words": ["fortis", "omnis", "tristis", "felix", "ingens", "brevis"], "cases": ["nom", "acc", "abl"]}]
+},
+{
+ "id": 14, "title": "The Perfect", "latin": "Vēnī, vīdī, vīcī", "symbol": "flag.checkered",
+ "summary": "Completed actions: I came, I saw, I conquered — and had, and will have.",
+ "sections": [
+  {"heading": "The perfect stem", "body": "The **third principal part** is the first person of the perfect. Remove the *-ī* to get the stem: *vincō, vincere, **vīcī**, victum* → *vīc-*.\n\nThe perfect tells you what **happened**, or what **has happened**: *vīcī* = “I conquered” or “I have conquered”."},
+  {"heading": "Endings", "body": "Every verb, regular or irregular, uses the same perfect endings:\n\n**-ī, -istī, -it, -imus, -istis, -ērunt**\n\n*Vēnī, vīdī, vīcī* — “I came, I saw, I conquered” — are three perfects, of *veniō*, *videō* and *vincō*.", "tables": [{"kind": "verb", "word": "vinco", "tenses": ["perfect", "pluperfect", "futurePerfect"]}]},
+  {"heading": "Pluperfect and future perfect", "body": "Add the past and future of *sum* to the perfect stem:\n\n• **Pluperfect** (had …): *vīceram, vīcerās, vīcerat…*\n• **Future perfect** (will have …): *vīcerō, vīceris, vīcerit…*\n\nEven *sum* is regular here: *fuī, fuistī, fuit* — I was / have been."}
+ ],
+ "sentences": [
+  {"la": "Vēnī, vīdī, vīcī.", "en": "I came, I saw, I conquered."},
+  {"la": "Caesar Gallōs vīcit.", "en": "Caesar conquered the Gauls."},
+  {"la": "Puella rosam cēpit.", "en": "The girl took the rose."},
+  {"la": "Mīlitēs urbem relīquērunt.", "en": "The soldiers left the city."},
+  {"la": "Postquam cēnam parāvit, fēmina dormīvit.", "en": "After she prepared dinner, the woman slept."},
+  {"la": "Epistulam tandem accēpī.", "en": "At last I received the letter."},
+  {"la": "Subitō puer cecidit.", "en": "Suddenly the boy fell."},
+  {"la": "Iam amīcōs relīquerat.", "en": "He had already left the friends."}
+ ],
+ "drills": [{"type": "verb", "tenses": ["perfect", "pluperfect"]}, {"type": "verb", "tenses": ["present", "perfect"]}]
+},
+{
+ "id": 15, "title": "Asking Questions", "latin": "Interrogā!", "symbol": "questionmark.bubble.fill",
+ "summary": "Yes/no questions, question words, and how to say yes and no.",
+ "sections": [
+  {"heading": "Yes/no questions", "body": "Attach **-ne** to the first word of the sentence, usually the verb:\n\n• *Intellegisne?* — Do you understand?\n• **Nōnne** expects “yes”: *Nōnne Latīnē intellegis?* — You understand Latin, don't you?\n• **Num** expects “no”: *Num pecūniam habēs?* — You don't have money, do you?"},
+  {"heading": "Question words", "body": "Learn these as a set:", "tables": [{"kind": "endings", "title": "questions"}]},
+  {"heading": "Yes and no", "body": "Latin has no exact words for yes and no. Usually you repeat the verb: *Vidēsne? — Videō.* (Do you see? — I see.) *Nōn videō.* (No.)\n\nYou can also say *ita*, *ita vērō*, *sānē* or *certē* for yes, and *minimē* (not at all) for no."}
+ ],
+ "sentences": [
+  {"la": "Quid agis, amīce?", "en": "How are you, friend?"},
+  {"la": "Intellegisne Latīnē?", "en": "Do you understand Latin?"},
+  {"la": "Num pecūniam habēs?", "en": "You don't have money, do you?"},
+  {"la": "Unde venīs?", "en": "Where do you come from?"},
+  {"la": "Quō ambulās?", "en": "Where are you walking to?"},
+  {"la": "Quandō veniēs?", "en": "When will you come?"},
+  {"la": "Nihil intellegō.", "en": "I understand nothing."},
+  {"la": "Quot librōs habēs?", "en": "How many books do you have?"}
+ ],
+ "drills": [{"type": "verb", "tenses": ["present", "future"]}]
+},
+{
+ "id": 16, "title": "Numbers and Time", "latin": "Ūnus, duo, trēs", "symbol": "number",
+ "summary": "Count to a thousand, and say when and for how long.",
+ "sections": [
+  {"heading": "Counting", "body": "Most numbers never change form. Only *ūnus, duo, trēs* (and the hundreds) decline to agree with their noun: *ūna puella, duae puellae, trēs puellae*.", "tables": [{"kind": "endings", "title": "numbers"}]},
+  {"heading": "When and how long", "body": "• **Time when** — ablative: *nocte* (at night), *hōrā tertiā* (at the third hour), *eō annō* (in that year).\n• **Duration** — accusative: *duās hōrās dormīvī* (I slept for two hours), *multōs annōs* (for many years).\n\nUseful adverbs: *hodiē* (today), *crās* (tomorrow), *heri* (yesterday), *māne* (in the morning)."},
+  {"heading": "Roman time", "body": "Romans divided daylight into twelve *hōrae*, so an hour was longer in summer than in winter. The first hour began at sunrise, and the sixth hour was noon. To ask the time: *Quota hōra est?*"}
+ ],
+ "sentences": [
+  {"la": "Hodiē trēs epistulās scrīpsī.", "en": "Today I wrote three letters."},
+  {"la": "Crās decem amīcī venient.", "en": "Tomorrow ten friends will come."},
+  {"la": "Heri duās hōrās dormīvī.", "en": "Yesterday I slept for two hours."},
+  {"la": "Annus duodecim mēnsēs habet.", "en": "A year has twelve months."},
+  {"la": "Māne ad forum ambulō.", "en": "In the morning I walk to the forum."},
+  {"la": "Quota hōra est?", "en": "What time is it?"},
+  {"la": "Ūnus vir et duae fēminae veniunt.", "en": "One man and two women are coming."}
+ ],
+ "drills": [{"type": "noun", "decl": [1, 2, 3], "cases": ["acc", "abl"]}]
+},
+{
+ "id": 17, "title": "Fourth & Fifth Declensions", "latin": "Diēs et spēs", "symbol": "sun.max.fill",
+ "summary": "The last two noun families: hand, army, house, day, thing, hope.",
+ "sections": [
+  {"heading": "Fourth declension", "body": "Fourth-declension nouns end in **-us** with a genitive in **-ūs**, and most are masculine: *exercitus, exercitūs* (army). *Manus* (hand) is feminine. A few neuters end in **-ū**: *cornū* (horn).\n\nThe long ū is the giveaway: *manus* (nominative) and *manūs* (genitive, or plural).", "tables": [{"kind": "noun", "word": "manus"}]},
+  {"heading": "Domus: home", "body": "*Domus* (house) mixes 2nd- and 4th-declension forms, and has special forms for “home” without a preposition:\n\n• *domī* — at home\n• *domum* — homeward: *Domum eō.* — I'm going home.\n• *domō* — from home", "tables": [{"kind": "noun", "word": "domus"}]},
+  {"heading": "Fifth declension", "body": "Fifth-declension nouns end in **-ēs**, with a genitive in **-eī** or **-ēī**: *diēs* (day), *rēs* (thing), *spēs* (hope), *fidēs* (faith). There are only a few of them, but they're very common.\n\n*Rēs* is a do-anything word: *rēs pūblica* is “the public thing”, the republic.", "tables": [{"kind": "noun", "word": "dies"}, {"kind": "noun", "word": "res"}]}
+ ],
+ "sentences": [
+  {"la": "Dum spīrō, spērō.", "en": "While I breathe, I hope."},
+  {"la": "Exercitus urbem cēpit.", "en": "The army captured the city."},
+  {"la": "Domum ambulāmus.", "en": "We are walking home."},
+  {"la": "Spēs mea magna est.", "en": "My hope is great."},
+  {"la": "Multōs diēs in urbe mānsimus.", "en": "We stayed in the city for many days."},
+  {"la": "Rēs pūblica in perīculō est.", "en": "The republic is in danger."},
+  {"la": "Puer manum patris tenet.", "en": "The boy holds his father's hand."},
+  {"la": "Senātus mīlitibus fidem nōn habēbat.", "en": "The senate did not trust the soldiers."}
+ ],
+ "drills": [{"type": "noun", "decl": [4, 5]}]
+},
+{
+ "id": 18, "title": "Pronouns", "latin": "Ego, tū, ille", "symbol": "person.2.fill",
+ "summary": "I, you, he, she, this, that, who, and himself.",
+ "sections": [
+  {"heading": "Personal pronouns", "body": "Because the verb ending already shows the subject, *ego, tū, nōs, vōs* appear in the nominative only for emphasis: *Ego labōrō, tū dormīs!* — **I'm** working, **you're** sleeping! Their other cases are used all the time: *mē, tē, mihi, tibi, nōbīs, vōbīs*.", "tables": [{"kind": "pronoun", "word": "ego"}, {"kind": "pronoun", "word": "tu"}]},
+  {"heading": "He, she, it — this and that", "body": "*Is, ea, id* is the ordinary “he, she, it”. *Hic* means “this (here)” and *ille* means “that (there)”; they also mean “the latter” and “the former”.", "tables": [{"kind": "pronoun", "word": "is"}, {"kind": "pronoun", "word": "hic"}, {"kind": "pronoun", "word": "ille"}]},
+  {"heading": "Who, which: the relative", "body": "*Quī, quae, quod* takes its **gender and number** from the word it refers to, but its **case** from its job in its own clause:\n\n• *Puer **quem** vidēs est frāter meus.* — The boy **whom** you see is my brother. (masc. sg. like *puer*; accusative because you see him.)", "tables": [{"kind": "pronoun", "word": "qui"}]},
+  {"heading": "Self", "body": "*Ipse* adds emphasis: *rēx ipse*, the king himself. *Sē* (and the adjective *suus*) points back to the subject: *Puella sē spectat* — the girl looks at herself."}
+ ],
+ "sentences": [
+  {"la": "Ego tē videō, tū mē vidēs.", "en": "I see you, you see me."},
+  {"la": "Hic liber est meus.", "en": "This book is mine."},
+  {"la": "Illa puella cantat.", "en": "That girl is singing."},
+  {"la": "Eum nōn videō.", "en": "I don't see him."},
+  {"la": "Puer quem vidēs est frāter meus.", "en": "The boy whom you see is my brother."},
+  {"la": "Fēmina quae cantat est māter mea.", "en": "The woman who is singing is my mother."},
+  {"la": "Ipse rēx venit.", "en": "The king himself is coming."},
+  {"la": "Puella sē in aquā spectat.", "en": "The girl looks at herself in the water."},
+  {"la": "Nōbīs fābulam nārrā!", "en": "Tell us a story!"}
+ ],
+ "drills": [{"type": "adj", "words": ["meus", "tuus", "noster", "suus"], "cases": ["nom", "acc", "abl"]}]
+},
+{
+ "id": 19, "title": "Let's Speak Latin!", "latin": "Loquāmur!", "symbol": "bubble.left.and.bubble.right.fill",
+ "summary": "Commands, and the irregular verbs you need most: can, go, want, bring, speak.",
+ "sections": [
+  {"heading": "Giving commands", "body": "The singular imperative is usually just the present stem: *amā!, vidē!, audī!* In the 3rd conjugation it ends in **-e**: *pete!, cape!* For the plural, add **-te** (*-ite* in the 3rd): *amāte, vidēte, audīte, dūcite*.\n\nFour common verbs have short commands: **dīc!** (say), **dūc!** (lead), **fac!** (do), **fer!** (bring).\n\nTo say “don't”, use **nōlī** (or **nōlīte**) with an infinitive: *Nōlī timēre!* — Don't be afraid!"},
+  {"heading": "Irregular verbs", "body": "• *possum* (I can) = *pot-* + *sum*: *possum, potes, potest…*\n• *eō* (I go): *eō, īs, it, īmus, ītis, eunt*\n• *volō* (I want): *volō, vīs, vult, volumus, vultis, volunt*\n• *ferō* (I bring): *ferō, fers, fert…*", "tables": [{"kind": "verb", "word": "possum", "tenses": ["present"]}, {"kind": "verb", "word": "eo", "tenses": ["present"]}, {"kind": "verb", "word": "volo", "tenses": ["present"]}]},
+  {"heading": "Loquor: to speak", "body": "This app is named after *loquī*, “to speak”. *Loquor* is **deponent**: it has passive endings (*-or, -ris, -tur, -mur, -minī, -ntur*) but an active meaning.\n\n• *Latīnē loquor.* — I speak Latin.\n• *Loquerisne Latīnē?* — Do you speak Latin?\n• *Loquere!* — Speak!\n\n**Loquāmur!** Let's talk!", "tables": [{"kind": "verb", "word": "loquor", "tenses": ["present"]}]}
+ ],
+ "sentences": [
+  {"la": "Latīnē loquī possum.", "en": "I can speak Latin."},
+  {"la": "Quō īs?", "en": "Where are you going?"},
+  {"la": "Ad forum eō.", "en": "I am going to the forum."},
+  {"la": "Vīsne vīnum?", "en": "Do you want wine?"},
+  {"la": "Nōlī timēre!", "en": "Don't be afraid!"},
+  {"la": "Fer mihi aquam, quaesō.", "en": "Bring me water, please."},
+  {"la": "Venī, audī, loquere!", "en": "Come, listen, speak!"},
+  {"la": "Latīnē loquimur.", "en": "We speak Latin."},
+  {"la": "Volō Latīnē loquī.", "en": "I want to speak Latin."}
+ ],
+ "drills": [{"type": "verb", "words": ["sum", "possum", "eo", "volo", "fero"], "tenses": ["present"]}, {"type": "verb", "words": ["loquor"], "tenses": ["present", "imperfect", "future"]}]
+}
+]

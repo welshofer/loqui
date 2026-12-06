@@ -1,0 +1,292 @@
+[
+{
+ "id": "marcus-iulia", "title": "Marcus and Julia", "latin": "Mārcus et Iūlia", "level": 1,
+ "intro": "A first story, using the words from lessons 1–8. Read it aloud, then tap any word you don't know.",
+ "lines": [
+  {"la": "Mārcus est puer Rōmānus.", "en": "Marcus is a Roman boy."},
+  {"la": "Iūlia est puella Rōmāna.", "en": "Julia is a Roman girl."},
+  {"la": "Mārcus et Iūlia sunt amīcī.", "en": "Marcus and Julia are friends."},
+  {"la": "Iūlia rosās amat et saepe cantat.", "en": "Julia loves roses and often sings."},
+  {"la": "Mārcus equōs amat.", "en": "Marcus loves horses."},
+  {"la": "Hodiē Mārcus Iūliam vocat: “Salvē, Iūlia! Quid agis?”", "en": "Today Marcus calls Julia: “Hello, Julia! How are you?”"},
+  {"la": "“Bene, grātiās!” respondet Iūlia. “Et tū?”", "en": "“Well, thanks!” Julia answers. “And you?”"},
+  {"la": "“Optimē! Spectā! Equum novum habeō.”", "en": "“Excellent! Look! I have a new horse.”"},
+  {"la": "Iūlia equum spectat et rīdet.", "en": "Julia looks at the horse and smiles."},
+  {"la": "“Equus tuus pulcher est!”", "en": "“Your horse is beautiful!”"}
+ ],
+ "glossary": [
+  {"la": "Mārcus", "en": "Marcus (a boy's name)", "forms": ["Mārcus", "Mārce"]},
+  {"la": "Iūlia", "en": "Julia (a girl's name)", "forms": ["Iūlia", "Iūliam"]},
+  {"la": "spectā", "en": "look! (a command, from spectō)"}
+ ]
+},
+{
+ "id": "in-taberna", "title": "At the Inn", "latin": "In Tabernā", "level": 1,
+ "intro": "A short dialogue you can act out. Practice each line, then try playing both parts.",
+ "lines": [
+  {"la": "CAUPŌ: Salvēte, amīcī! Quid vultis?", "en": "INNKEEPER: Hello, friends! What would you like?"},
+  {"la": "MĀRCUS: Salvē! Ēsurīmus et sitīmus.", "en": "MARCUS: Hello! We're hungry and thirsty."},
+  {"la": "CAUPŌ: Habeō pānem, cāseum et vīnum bonum.", "en": "INNKEEPER: I have bread, cheese and good wine."},
+  {"la": "IŪLIA: Aquam, quaesō, et pānem.", "en": "JULIA: Water, please, and bread."},
+  {"la": "MĀRCUS: Mihi vīnum dā, quaesō!", "en": "MARCUS: Give me wine, please!"},
+  {"la": "CAUPŌ: Ecce! Bene vōbīs!", "en": "INNKEEPER: Here you are! Cheers!"},
+  {"la": "IŪLIA: Quantī cōnstat?", "en": "JULIA: How much does it cost?"},
+  {"la": "CAUPŌ: Decem assēs.", "en": "INNKEEPER: Ten asses (copper coins)."},
+  {"la": "MĀRCUS: Ecce pecūnia. Grātiās tibi agimus!", "en": "MARCUS: Here's the money. Thank you!"},
+  {"la": "CAUPŌ: Libenter. Valēte!", "en": "INNKEEPER: You're welcome. Goodbye!"}
+ ],
+ "glossary": [
+  {"la": "caupō, caupōnis m.", "en": "innkeeper", "forms": ["CAUPŌ", "caupō"]},
+  {"la": "vultis", "en": "you (pl.) want — from volō"},
+  {"la": "ēsurīmus", "en": "we are hungry — from ēsuriō"},
+  {"la": "sitīmus", "en": "we are thirsty — from sitiō"},
+  {"la": "pānis, pānis m.", "en": "bread", "forms": ["pānem"]},
+  {"la": "cāseus, cāseī m.", "en": "cheese", "forms": ["cāseum"]},
+  {"la": "dā", "en": "give! (command, from dō)"},
+  {"la": "ecce", "en": "look! here is…"},
+  {"la": "quantī cōnstat", "en": "how much does it cost?", "forms": ["quantī", "cōnstat"]},
+  {"la": "as, assis m.", "en": "an as, a small copper coin", "forms": ["assēs"]}
+ ]
+},
+{
+ "id": "sententiae", "title": "Famous Sayings", "latin": "Sententiae", "level": 1,
+ "intro": "Short sayings that have lasted two thousand years. Many use grammar you already know.",
+ "lines": [
+  {"la": "Vēnī, vīdī, vīcī.", "en": "I came, I saw, I conquered. — Julius Caesar"},
+  {"la": "Ālea iacta est.", "en": "The die is cast. — Caesar"},
+  {"la": "Carpe diem.", "en": "Seize the day. — Horace"},
+  {"la": "Dum spīrō, spērō.", "en": "While I breathe, I hope."},
+  {"la": "Omnia vincit amor.", "en": "Love conquers all. — Virgil"},
+  {"la": "Errāre hūmānum est.", "en": "To err is human."},
+  {"la": "Fortēs fortūna adiuvat.", "en": "Fortune helps the brave. — Terence"},
+  {"la": "Festīnā lentē.", "en": "Make haste slowly. — Augustus"},
+  {"la": "Mēns sāna in corpore sānō.", "en": "A sound mind in a sound body. — Juvenal"},
+  {"la": "Cōgitō, ergō sum.", "en": "I think, therefore I am. — Descartes"},
+  {"la": "Per aspera ad astra.", "en": "Through hardships to the stars."},
+  {"la": "Ōdī et amō.", "en": "I hate and I love. — Catullus"}
+ ],
+ "glossary": [
+  {"la": "ālea, āleae f.", "en": "a die, dice; gambling", "forms": ["ālea"]},
+  {"la": "iacta est", "en": "has been thrown (from iaciō, throw)", "forms": ["iacta"]},
+  {"la": "carpō, carpere", "en": "to pluck, seize, enjoy", "forms": ["carpe"]},
+  {"la": "diem", "en": "day (accusative of diēs)"},
+  {"la": "dum", "en": "while"},
+  {"la": "spīrō, spīrāre", "en": "to breathe", "forms": ["spīrō"]},
+  {"la": "spērō, spērāre", "en": "to hope", "forms": ["spērō"]},
+  {"la": "omnia", "en": "all things (neuter plural of omnis)"},
+  {"la": "errō, errāre", "en": "to wander; make a mistake", "forms": ["errāre"]},
+  {"la": "hūmānus, -a, -um", "en": "human", "forms": ["hūmānum"]},
+  {"la": "adiuvō, adiuvāre", "en": "to help", "forms": ["adiuvat"]},
+  {"la": "festīnō, festīnāre", "en": "to hurry", "forms": ["festīnā"]},
+  {"la": "mēns, mentis f.", "en": "mind", "forms": ["mēns"]},
+  {"la": "sānus, -a, -um", "en": "healthy, sound", "forms": ["sāna", "sānō"]},
+  {"la": "cōgitō, cōgitāre", "en": "to think", "forms": ["cōgitō"]},
+  {"la": "ergō", "en": "therefore"},
+  {"la": "asper, aspera, asperum", "en": "rough, harsh; (neuter pl.) hardships", "forms": ["aspera"]},
+  {"la": "astrum, astrī n.", "en": "star", "forms": ["astra"]},
+  {"la": "ōdī", "en": "I hate"}
+ ]
+},
+{
+ "id": "in-foro", "title": "In the Forum", "latin": "In Forō", "level": 2,
+ "intro": "A busy morning in the heart of Rome. Uses the third declension and the prepositions from lesson 10.",
+ "lines": [
+  {"la": "Forum Rōmānum magnum et clārum est.", "en": "The Roman Forum is large and famous."},
+  {"la": "Multī hominēs in forō ambulant.", "en": "Many people are walking in the forum."},
+  {"la": "Mercātōrēs cibum et vīnum vēndunt.", "en": "Merchants are selling food and wine."},
+  {"la": "Senātōrēs dē lēgibus et dē bellō dīcunt.", "en": "Senators are talking about laws and about war."},
+  {"la": "Puerī per forum currunt et clāmant.", "en": "Boys run through the forum and shout."},
+  {"la": "Prope templum poēta fābulam longam nārrat.", "en": "Near the temple a poet is telling a long story."},
+  {"la": "Hominēs poētam audiunt et rīdent.", "en": "The people listen to the poet and laugh."},
+  {"la": "Subitō magnus clāmor est!", "en": "Suddenly there is a great shout!"},
+  {"la": "Exercitus ad urbem venit.", "en": "The army is coming to the city."},
+  {"la": "Omnēs ad viam currunt et spectant.", "en": "Everyone runs to the road and watches."}
+ ],
+ "glossary": [
+  {"la": "mercātor, mercātōris m.", "en": "merchant", "forms": ["mercātōrēs"]},
+  {"la": "vēndō, vēndere", "en": "to sell", "forms": ["vēndunt"]},
+  {"la": "senātor, senātōris m.", "en": "senator", "forms": ["senātōrēs"]},
+  {"la": "clāmō, clāmāre", "en": "to shout", "forms": ["clāmant"]},
+  {"la": "prope (+ acc.)", "en": "near", "forms": ["prope"]},
+  {"la": "clāmor, clāmōris m.", "en": "shout, uproar", "forms": ["clāmor"]}
+ ]
+},
+{
+ "id": "vulpes-uva", "title": "The Fox and the Grapes", "latin": "Vulpēs et Ūva", "level": 2,
+ "intro": "Aesop's fable, retold in simple Latin. The fox's story is told mostly in the perfect tense.",
+ "source": "After Aesop and Phaedrus",
+ "lines": [
+  {"la": "Vulpēs ēsuriēbat.", "en": "A fox was hungry."},
+  {"la": "In vīneā ūvās vīdit, altās et pulchrās.", "en": "In a vineyard she saw grapes, high and beautiful."},
+  {"la": "“Ūvās cupiō!” dīxit vulpēs.", "en": "“I want the grapes!” said the fox."},
+  {"la": "Saluit, sed ūvās nōn tetigit.", "en": "She jumped, but did not touch the grapes."},
+  {"la": "Iterum saluit, iterum frūstrā.", "en": "She jumped again, again in vain."},
+  {"la": "Tandem vulpēs discessit et dīxit:", "en": "At last the fox went away and said:"},
+  {"la": "“Ūvae nōn mātūrae sunt. Acerbās nōlō!”", "en": "“The grapes aren't ripe. I don't want sour ones!”"},
+  {"la": "Fābula docet: hominēs saepe contemnunt quod habēre nōn possunt.", "en": "The story teaches: people often scorn what they cannot have."}
+ ],
+ "glossary": [
+  {"la": "vulpēs, vulpis f.", "en": "fox", "forms": ["vulpēs"]},
+  {"la": "ēsuriō, ēsurīre", "en": "to be hungry", "forms": ["ēsuriēbat"]},
+  {"la": "vīnea, vīneae f.", "en": "vineyard", "forms": ["vīneā"]},
+  {"la": "ūva, ūvae f.", "en": "grape, bunch of grapes", "forms": ["ūvās", "ūvae", "ūva"]},
+  {"la": "saliō, salīre, saluī", "en": "to jump", "forms": ["saluit"]},
+  {"la": "tangō, tangere, tetigī", "en": "to touch", "forms": ["tetigit"]},
+  {"la": "iterum", "en": "again"},
+  {"la": "frūstrā", "en": "in vain"},
+  {"la": "mātūrus, -a, -um", "en": "ripe", "forms": ["mātūrae"]},
+  {"la": "acerbus, -a, -um", "en": "sour, bitter", "forms": ["acerbās"]},
+  {"la": "contemnō, contemnere", "en": "to scorn, despise", "forms": ["contemnunt"]},
+  {"la": "quod", "en": "what, that which (here a relative pronoun)"}
+ ]
+},
+{
+ "id": "gaudeamus", "title": "Gaudeamus", "latin": "Gaudeāmus igitur", "level": 3,
+ "intro": "The first verse of the medieval student song still sung at graduations across Europe. It's traditionally sung in Church Latin pronunciation.",
+ "source": "Traditional student song",
+ "suggestEcclesiastical": true,
+ "lines": [
+  {"la": "Gaudeāmus igitur,", "en": "Let us rejoice, therefore,"},
+  {"la": "iuvenēs dum sumus;", "en": "while we are young;"},
+  {"la": "post iūcundam iuventūtem,", "en": "after a pleasant youth,"},
+  {"la": "post molestam senectūtem", "en": "after a troublesome old age,"},
+  {"la": "nōs habēbit humus.", "en": "the earth will have us."}
+ ],
+ "glossary": [
+  {"la": "gaudeāmus", "en": "let us rejoice (from gaudeō)"},
+  {"la": "igitur", "en": "therefore"},
+  {"la": "iuvenis, iuvenis m.", "en": "young person", "forms": ["iuvenēs"]},
+  {"la": "dum", "en": "while"},
+  {"la": "iūcundus, -a, -um", "en": "pleasant, delightful", "forms": ["iūcundam"]},
+  {"la": "iuventūs, iuventūtis f.", "en": "youth", "forms": ["iuventūtem"]},
+  {"la": "molestus, -a, -um", "en": "troublesome, annoying", "forms": ["molestam"]},
+  {"la": "senectūs, senectūtis f.", "en": "old age", "forms": ["senectūtem"]},
+  {"la": "humus, humī f.", "en": "earth, ground", "forms": ["humus"]}
+ ]
+},
+{
+ "id": "pater-noster", "title": "The Lord's Prayer", "latin": "Pater Noster", "level": 3,
+ "intro": "The best-known prayer in Latin, as said in the Western Church for over 1,500 years. Try it with Ecclesiastical pronunciation.",
+ "source": "Matthew 6:9–13, Vulgate tradition",
+ "suggestEcclesiastical": true,
+ "lines": [
+  {"la": "Pater noster, quī es in caelīs,", "en": "Our Father, who art in heaven,"},
+  {"la": "sānctificētur nōmen tuum.", "en": "hallowed be thy name."},
+  {"la": "Adveniat rēgnum tuum.", "en": "Thy kingdom come."},
+  {"la": "Fīat voluntās tua, sīcut in caelō et in terrā.", "en": "Thy will be done, on earth as it is in heaven."},
+  {"la": "Pānem nostrum quotīdiānum dā nōbīs hodiē,", "en": "Give us this day our daily bread,"},
+  {"la": "et dīmitte nōbīs dēbita nostra,", "en": "and forgive us our debts,"},
+  {"la": "sīcut et nōs dīmittimus dēbitōribus nostrīs.", "en": "as we also forgive our debtors."},
+  {"la": "Et nē nōs indūcās in tentātiōnem,", "en": "And lead us not into temptation,"},
+  {"la": "sed līberā nōs ā malō. Āmēn.", "en": "but deliver us from evil. Amen."}
+ ],
+ "glossary": [
+  {"la": "sānctificētur", "en": "may it be made holy"},
+  {"la": "adveniat", "en": "may it come"},
+  {"la": "rēgnum, rēgnī n.", "en": "kingdom", "forms": ["rēgnum"]},
+  {"la": "fīat", "en": "may it be done, let it happen"},
+  {"la": "voluntās, voluntātis f.", "en": "will, wish", "forms": ["voluntās"]},
+  {"la": "sīcut", "en": "just as"},
+  {"la": "pānis, pānis m.", "en": "bread", "forms": ["pānem"]},
+  {"la": "quotīdiānus, -a, -um", "en": "daily", "forms": ["quotīdiānum"]},
+  {"la": "dīmittō, dīmittere", "en": "to send away; forgive", "forms": ["dīmitte", "dīmittimus"]},
+  {"la": "dēbitum, dēbitī n.", "en": "debt", "forms": ["dēbita"]},
+  {"la": "dēbitor, dēbitōris m.", "en": "debtor", "forms": ["dēbitōribus"]},
+  {"la": "nē … indūcās", "en": "do not lead", "forms": ["nē", "indūcās"]},
+  {"la": "tentātiō, tentātiōnis f.", "en": "temptation, trial", "forms": ["tentātiōnem"]},
+  {"la": "līberō, līberāre", "en": "to set free, deliver", "forms": ["līberā"]}
+ ]
+},
+{
+ "id": "catullus-85", "title": "I Hate and I Love", "latin": "Ōdī et amō", "level": 4,
+ "intro": "One of the most famous love poems ever written: two lines and fourteen words. Catullus wrote it about Lesbia around 60 BC.",
+ "source": "Catullus, Carmen 85",
+ "lines": [
+  {"la": "Ōdī et amō. Quārē id faciam, fortasse requīris.", "en": "I hate and I love. Why I do this, perhaps you ask."},
+  {"la": "Nesciō, sed fierī sentiō et excrucior.", "en": "I don't know, but I feel it happening, and I am in torment."}
+ ],
+ "glossary": [
+  {"la": "ōdī", "en": "I hate (perfect form, present meaning)"},
+  {"la": "quārē", "en": "why, for what reason"},
+  {"la": "id", "en": "this, it (from is, ea, id)"},
+  {"la": "faciam", "en": "I do (subjunctive of faciō)"},
+  {"la": "requīrō, requīrere", "en": "to ask, inquire", "forms": ["requīris"]},
+  {"la": "fierī", "en": "to happen, be done"},
+  {"la": "excruciō, excruciāre", "en": "to torture; (passive) be tormented", "forms": ["excrucior"]}
+ ]
+},
+{
+ "id": "carpe-diem", "title": "Seize the Day", "latin": "Carpe diem", "level": 4,
+ "intro": "Horace's ode to Leuconoe, the source of “carpe diem”. Notice “dum loquimur”: while we speak, time is running away.",
+ "source": "Horace, Odes 1.11",
+ "lines": [
+  {"la": "Tū nē quaesierīs — scīre nefās — quem mihi, quem tibi", "en": "Don't ask (it's wrong to know) what end for me, what end for you"},
+  {"la": "fīnem dī dederint, Leuconoē, nec Babylōniōs", "en": "the gods have given, Leuconoe, and don't meddle with Babylonian"},
+  {"la": "temptārīs numerōs. Ut melius, quidquid erit, patī!", "en": "horoscopes. How much better to endure whatever will be!"},
+  {"la": "Seu plūrēs hiemēs seu tribuit Iuppiter ultimam,", "en": "Whether Jupiter has granted us more winters, or this one as the last,"},
+  {"la": "quae nunc oppositīs dēbilitat pūmicibus mare", "en": "which now wears out the Tyrrhenian sea"},
+  {"la": "Tyrrhēnum: sapiās, vīna liquēs, et spatiō brevī", "en": "against the rocks opposite: be wise, strain the wine, and in this short span"},
+  {"la": "spem longam resecēs. Dum loquimur, fūgerit invida", "en": "cut back long hope. While we speak, envious time"},
+  {"la": "aetās: carpe diem, quam minimum crēdula posterō.", "en": "will have fled: seize the day, trusting as little as possible in tomorrow."}
+ ],
+ "glossary": [
+  {"la": "nē quaesierīs", "en": "don't ask (a polite prohibition)", "forms": ["quaesierīs"]},
+  {"la": "nefās", "en": "wrong, forbidden by the gods"},
+  {"la": "fīnis, fīnis m.", "en": "end", "forms": ["fīnem"]},
+  {"la": "dī", "en": "the gods (plural of deus)"},
+  {"la": "dederint", "en": "have given (from dō)"},
+  {"la": "Leuconoē", "en": "Leuconoe, the woman Horace is addressing"},
+  {"la": "Babylōnius, -a, -um", "en": "Babylonian, i.e. astrological", "forms": ["Babylōniōs"]},
+  {"la": "temptārīs", "en": "try, meddle with (= temptāverīs)"},
+  {"la": "numerus, numerī m.", "en": "number; (here) astrological tables", "forms": ["numerōs"]},
+  {"la": "melius", "en": "better"},
+  {"la": "quidquid", "en": "whatever"},
+  {"la": "patior, patī", "en": "to endure, suffer", "forms": ["patī"]},
+  {"la": "seu … seu", "en": "whether … or"},
+  {"la": "hiems, hiemis f.", "en": "winter", "forms": ["hiemēs"]},
+  {"la": "tribuō, tribuere, tribuī", "en": "to grant, assign", "forms": ["tribuit"]},
+  {"la": "Iuppiter, Iovis m.", "en": "Jupiter, king of the gods", "forms": ["Iuppiter"]},
+  {"la": "ultimus, -a, -um", "en": "last", "forms": ["ultimam"]},
+  {"la": "dēbilitō, dēbilitāre", "en": "to weaken, wear out", "forms": ["dēbilitat"]},
+  {"la": "pūmex, pūmicis m.", "en": "pumice, porous rock", "forms": ["pūmicibus"]},
+  {"la": "sapiō, sapere", "en": "to be wise", "forms": ["sapiās"]},
+  {"la": "liquō, liquāre", "en": "to strain, clarify (wine)", "forms": ["liquēs"]},
+  {"la": "spatium, spatiī n.", "en": "space, span (of time)", "forms": ["spatiō"]},
+  {"la": "resecō, resecāre", "en": "to cut back, prune", "forms": ["resecēs"]},
+  {"la": "invidus, -a, -um", "en": "envious, jealous", "forms": ["invida"]},
+  {"la": "aetās, aetātis f.", "en": "age, lifetime, time", "forms": ["aetās"]},
+  {"la": "crēdulus, -a, -um", "en": "trusting (+ dative)", "forms": ["crēdula"]},
+  {"la": "posterus, -a, -um", "en": "next, following; (here) the next day", "forms": ["posterō"]}
+ ]
+},
+{
+ "id": "gallia", "title": "All Gaul Is Divided", "latin": "Gallia est omnis dīvīsa", "level": 4,
+ "intro": "The opening of Caesar's Gallic War, the first real Latin prose most students read. Clear, plain and confident, it's how a Roman general wrote.",
+ "source": "Caesar, Dē Bellō Gallicō 1.1 (excerpt)",
+ "lines": [
+  {"la": "Gallia est omnis dīvīsa in partēs trēs,", "en": "Gaul as a whole is divided into three parts,"},
+  {"la": "quārum ūnam incolunt Belgae, aliam Aquītānī,", "en": "one of which the Belgae inhabit, another the Aquitani,"},
+  {"la": "tertiam quī ipsōrum linguā Celtae, nostrā Gallī appellantur.", "en": "and the third, those who are called Celts in their own language and Gauls in ours."},
+  {"la": "Hī omnēs linguā, īnstitūtīs, lēgibus inter sē differunt.", "en": "All these differ from one another in language, customs and laws."},
+  {"la": "Gallōs ab Aquītānīs Garumna flūmen,", "en": "The river Garonne separates the Gauls from the Aquitani,"},
+  {"la": "ā Belgīs Mātrona et Sēquana dīvidit.", "en": "and the Marne and the Seine separate them from the Belgae."},
+  {"la": "Hōrum omnium fortissimī sunt Belgae.", "en": "Of all these, the bravest are the Belgae."}
+ ],
+ "glossary": [
+  {"la": "Gallia, Galliae f.", "en": "Gaul (roughly modern France and Belgium)", "forms": ["Gallia"]},
+  {"la": "dīvīsus, -a, -um", "en": "divided", "forms": ["dīvīsa"]},
+  {"la": "pars, partis f.", "en": "part", "forms": ["partēs"]},
+  {"la": "quārum", "en": "of which (genitive plural of quī)"},
+  {"la": "incolō, incolere", "en": "to inhabit", "forms": ["incolunt"]},
+  {"la": "alius, alia, aliud", "en": "another", "forms": ["aliam"]},
+  {"la": "tertius, -a, -um", "en": "third", "forms": ["tertiam"]},
+  {"la": "lingua, linguae f.", "en": "tongue, language", "forms": ["linguā"]},
+  {"la": "appellō, appellāre", "en": "to call, name", "forms": ["appellantur"]},
+  {"la": "īnstitūtum, īnstitūtī n.", "en": "custom, institution", "forms": ["īnstitūtīs"]},
+  {"la": "differō, differre", "en": "to differ", "forms": ["differunt"]},
+  {"la": "flūmen, flūminis n.", "en": "river", "forms": ["flūmen"]},
+  {"la": "dīvidō, dīvidere", "en": "to divide, separate", "forms": ["dīvidit"]},
+  {"la": "fortissimus, -a, -um", "en": "bravest (superlative of fortis)", "forms": ["fortissimī"]}
+ ]
+}
+]

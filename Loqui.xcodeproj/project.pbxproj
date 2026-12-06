@@ -1,0 +1,577 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06F12B5EA5C4D8498FDC3909 /* LoquiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2ABDD65A4C0A26FE3C33D65 /* LoquiApp.swift */; };
+		2294FE50224903C24A41F532 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A64BB90BCC520F4CCF8D288D /* ReviewView.swift */; };
+		4096A82A4462D2E14919BBDC /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F2582F54986EB5D840C49C /* ProgressStore.swift */; };
+		41F85E51E81B9371622663F8 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82719A631379287D14F85B85 /* HomeView.swift */; };
+		461A62C9D7FB1928CCCAC8F2 /* vocab.json in Resources */ = {isa = PBXBuildFile; fileRef = 33EEDDE162907424E71595B5 /* vocab.json */; };
+		59675531FFCCD0EEC65EED48 /* SpeakPractice.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6CB3B7BEFFFE8C9A402E1C7 /* SpeakPractice.swift */; };
+		5D85DCB32649A50FDCEFCE91 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06B75EFBD787FEEB532042A1 /* Components.swift */; };
+		601F8448A66556A0B11F5ED7 /* phrases.json in Resources */ = {isa = PBXBuildFile; fileRef = C8D998A14685580DAC3ACA95 /* phrases.json */; };
+		65859403514E3410CC0C684A /* Speaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816857DD53CFA83A306809DE /* Speaker.swift */; };
+		6929963C6A50986953555BB1 /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F134F70380CCC31D7159305E /* ReaderView.swift */; };
+		6DF2D69C7207DC98D459381A /* Content.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FF52B59C2D02AC52FABC08B /* Content.swift */; };
+		6EFB93EB9C5137A16DB05D3B /* ExerciseViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E395A633EA558AB3F4DD76A /* ExerciseViews.swift */; };
+		8DBBB853A17D2298C330A1F5 /* lessons.json in Resources */ = {isa = PBXBuildFile; fileRef = 70301D49E2B9EF3A40E691B7 /* lessons.json */; };
+		8E32C161CE3F467E9CFE6ED8 /* PhrasesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B9F333C43A3EAB03E3482C /* PhrasesView.swift */; };
+		937C3EF86A5117BB737C5210 /* GrammarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 326D2335F99042F3C81D0202 /* GrammarView.swift */; };
+		A56E209C63F7755ED942902B /* LessonSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA802E1221B54E64BC9DF837 /* LessonSessionView.swift */; };
+		AC3E25DDFBF9EB35134A21CA /* Morphology.swift in Sources */ = {isa = PBXBuildFile; fileRef = C165DFB54C1A8CE8A69FAB2D /* Morphology.swift */; };
+		BB022FD96DC14376A52E917C /* DictionaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3045A362A7B60DE8B4000169 /* DictionaryView.swift */; };
+		C275B430F3E29F6EC7E52C0D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69544B1374DCF6CD8A19C0B /* SettingsView.swift */; };
+		C8E0C15BF379363731530CC8 /* TableFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24E0521CF548D7BCF8B4341 /* TableFactory.swift */; };
+		CD9549D40910AFB7D5033D86 /* LatinPhonetics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7D32618CDA38873212B793 /* LatinPhonetics.swift */; };
+		CEEEBE0CFC6DED3911081AA7 /* StaticTables.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828D534D2268C0F80D1C5816 /* StaticTables.swift */; };
+		D96BFA8D10E6EC47D75316F0 /* LoquiTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757B360501C344F2D59B54DF /* LoquiTests.swift */; };
+		E5A00514675003777B4B7F5A /* SpeechListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EF625ABFBD3EDFB1A39D733 /* SpeechListener.swift */; };
+		EB84038DA65FEF8AAD9B4816 /* QuizBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E7FAFB2DEAC42A7C8A94D8 /* QuizBuilder.swift */; };
+		F0D69D3599976F66CD7E8059 /* readings.json in Resources */ = {isa = PBXBuildFile; fileRef = B50DCFF390EB6926B0ADBA38 /* readings.json */; };
+		F395704C65C80818ADD180B0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9D611D2E234632A946FB4A2C /* Assets.xcassets */; };
+		F767BE1B9BAF878D918AA759 /* LessonsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28DA61879E82067717851A45 /* LessonsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6E3624C5808EBD2534655811 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3DE983A1D11EC3D63F0F797 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 229593CD2AA68FC64E371AD0;
+			remoteInfo = Loqui;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E7FAFB2DEAC42A7C8A94D8 /* QuizBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizBuilder.swift; sourceTree = "<group>"; };
+		06B75EFBD787FEEB532042A1 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		0F7D32618CDA38873212B793 /* LatinPhonetics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatinPhonetics.swift; sourceTree = "<group>"; };
+		28DA61879E82067717851A45 /* LessonsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonsView.swift; sourceTree = "<group>"; };
+		3045A362A7B60DE8B4000169 /* DictionaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryView.swift; sourceTree = "<group>"; };
+		326D2335F99042F3C81D0202 /* GrammarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrammarView.swift; sourceTree = "<group>"; };
+		33EEDDE162907424E71595B5 /* vocab.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = vocab.json; sourceTree = "<group>"; };
+		3E395A633EA558AB3F4DD76A /* ExerciseViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseViews.swift; sourceTree = "<group>"; };
+		3FF52B59C2D02AC52FABC08B /* Content.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content.swift; sourceTree = "<group>"; };
+		40F2582F54986EB5D840C49C /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		4FA7D2DD1DB47A78451A3F5C /* Loqui.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Loqui.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		70301D49E2B9EF3A40E691B7 /* lessons.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons.json; sourceTree = "<group>"; };
+		757B360501C344F2D59B54DF /* LoquiTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoquiTests.swift; sourceTree = "<group>"; };
+		816857DD53CFA83A306809DE /* Speaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Speaker.swift; sourceTree = "<group>"; };
+		82719A631379287D14F85B85 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		828D534D2268C0F80D1C5816 /* StaticTables.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaticTables.swift; sourceTree = "<group>"; };
+		8EF625ABFBD3EDFB1A39D733 /* SpeechListener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechListener.swift; sourceTree = "<group>"; };
+		9D611D2E234632A946FB4A2C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A64BB90BCC520F4CCF8D288D /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		B0B9F333C43A3EAB03E3482C /* PhrasesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhrasesView.swift; sourceTree = "<group>"; };
+		B2ABDD65A4C0A26FE3C33D65 /* LoquiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoquiApp.swift; sourceTree = "<group>"; };
+		B50DCFF390EB6926B0ADBA38 /* readings.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = readings.json; sourceTree = "<group>"; };
+		B6CB3B7BEFFFE8C9A402E1C7 /* SpeakPractice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakPractice.swift; sourceTree = "<group>"; };
+		C165DFB54C1A8CE8A69FAB2D /* Morphology.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Morphology.swift; sourceTree = "<group>"; };
+		C8D998A14685580DAC3ACA95 /* phrases.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = phrases.json; sourceTree = "<group>"; };
+		CA802E1221B54E64BC9DF837 /* LessonSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonSessionView.swift; sourceTree = "<group>"; };
+		D69544B1374DCF6CD8A19C0B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		EDD66A6915B883C30FDB100B /* LoquiTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LoquiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F134F70380CCC31D7159305E /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
+		F24E0521CF548D7BCF8B4341 /* TableFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableFactory.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1C9F75B0656DC6BBA7835C3C /* Loqui */ = {
+			isa = PBXGroup;
+			children = (
+				9D611D2E234632A946FB4A2C /* Assets.xcassets */,
+				912F303D9430C23A7B7CA5B9 /* App */,
+				3DCF64FEE455332EB7E11AE4 /* Engine */,
+				FF240BFA979F0FE6F5296808 /* Models */,
+				7B63D203EC4BEE87C7D73625 /* Resources */,
+				E528CE442790291D97CD6F19 /* Services */,
+				551C49A53D2EF05E53AD9601 /* Views */,
+			);
+			path = Loqui;
+			sourceTree = "<group>";
+		};
+		3DCF64FEE455332EB7E11AE4 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				0F7D32618CDA38873212B793 /* LatinPhonetics.swift */,
+				C165DFB54C1A8CE8A69FAB2D /* Morphology.swift */,
+				00E7FAFB2DEAC42A7C8A94D8 /* QuizBuilder.swift */,
+				828D534D2268C0F80D1C5816 /* StaticTables.swift */,
+				F24E0521CF548D7BCF8B4341 /* TableFactory.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		551C49A53D2EF05E53AD9601 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				06B75EFBD787FEEB532042A1 /* Components.swift */,
+				3045A362A7B60DE8B4000169 /* DictionaryView.swift */,
+				3E395A633EA558AB3F4DD76A /* ExerciseViews.swift */,
+				326D2335F99042F3C81D0202 /* GrammarView.swift */,
+				82719A631379287D14F85B85 /* HomeView.swift */,
+				CA802E1221B54E64BC9DF837 /* LessonSessionView.swift */,
+				28DA61879E82067717851A45 /* LessonsView.swift */,
+				B0B9F333C43A3EAB03E3482C /* PhrasesView.swift */,
+				F134F70380CCC31D7159305E /* ReaderView.swift */,
+				A64BB90BCC520F4CCF8D288D /* ReviewView.swift */,
+				D69544B1374DCF6CD8A19C0B /* SettingsView.swift */,
+				B6CB3B7BEFFFE8C9A402E1C7 /* SpeakPractice.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7B63D203EC4BEE87C7D73625 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				70301D49E2B9EF3A40E691B7 /* lessons.json */,
+				C8D998A14685580DAC3ACA95 /* phrases.json */,
+				B50DCFF390EB6926B0ADBA38 /* readings.json */,
+				33EEDDE162907424E71595B5 /* vocab.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		912F303D9430C23A7B7CA5B9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B2ABDD65A4C0A26FE3C33D65 /* LoquiApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9CE762CB3EFFB4E90A74F6C1 /* LoquiTests */ = {
+			isa = PBXGroup;
+			children = (
+				757B360501C344F2D59B54DF /* LoquiTests.swift */,
+			);
+			path = LoquiTests;
+			sourceTree = "<group>";
+		};
+		C4DCEE2B6AF0F56566F734AD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4FA7D2DD1DB47A78451A3F5C /* Loqui.app */,
+				EDD66A6915B883C30FDB100B /* LoquiTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D23D3339A699B651AC08CD4A = {
+			isa = PBXGroup;
+			children = (
+				1C9F75B0656DC6BBA7835C3C /* Loqui */,
+				9CE762CB3EFFB4E90A74F6C1 /* LoquiTests */,
+				C4DCEE2B6AF0F56566F734AD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E528CE442790291D97CD6F19 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				40F2582F54986EB5D840C49C /* ProgressStore.swift */,
+				816857DD53CFA83A306809DE /* Speaker.swift */,
+				8EF625ABFBD3EDFB1A39D733 /* SpeechListener.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FF240BFA979F0FE6F5296808 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3FF52B59C2D02AC52FABC08B /* Content.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		156E9E216F1280B4729F0C1D /* LoquiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 77E72999178A1DE58DB1002B /* Build configuration list for PBXNativeTarget "LoquiTests" */;
+			buildPhases = (
+				0978D9DF2543AB4A86F0D98D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				653EFC92F19104F4AD5A1E22 /* PBXTargetDependency */,
+			);
+			name = LoquiTests;
+			packageProductDependencies = (
+			);
+			productName = LoquiTests;
+			productReference = EDD66A6915B883C30FDB100B /* LoquiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		229593CD2AA68FC64E371AD0 /* Loqui */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00B0DC79D9A77C9AD8148702 /* Build configuration list for PBXNativeTarget "Loqui" */;
+			buildPhases = (
+				B496A6680EA59A45DF6C520F /* Sources */,
+				6A02A5724D3D34411B1E1E30 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Loqui;
+			packageProductDependencies = (
+			);
+			productName = Loqui;
+			productReference = 4FA7D2DD1DB47A78451A3F5C /* Loqui.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3DE983A1D11EC3D63F0F797 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					229593CD2AA68FC64E371AD0 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A4016D7A927B8D313F4AACC6 /* Build configuration list for PBXProject "Loqui" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D23D3339A699B651AC08CD4A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C4DCEE2B6AF0F56566F734AD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				229593CD2AA68FC64E371AD0 /* Loqui */,
+				156E9E216F1280B4729F0C1D /* LoquiTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A02A5724D3D34411B1E1E30 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F395704C65C80818ADD180B0 /* Assets.xcassets in Resources */,
+				8DBBB853A17D2298C330A1F5 /* lessons.json in Resources */,
+				601F8448A66556A0B11F5ED7 /* phrases.json in Resources */,
+				F0D69D3599976F66CD7E8059 /* readings.json in Resources */,
+				461A62C9D7FB1928CCCAC8F2 /* vocab.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0978D9DF2543AB4A86F0D98D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D96BFA8D10E6EC47D75316F0 /* LoquiTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B496A6680EA59A45DF6C520F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D85DCB32649A50FDCEFCE91 /* Components.swift in Sources */,
+				6DF2D69C7207DC98D459381A /* Content.swift in Sources */,
+				BB022FD96DC14376A52E917C /* DictionaryView.swift in Sources */,
+				6EFB93EB9C5137A16DB05D3B /* ExerciseViews.swift in Sources */,
+				937C3EF86A5117BB737C5210 /* GrammarView.swift in Sources */,
+				41F85E51E81B9371622663F8 /* HomeView.swift in Sources */,
+				CD9549D40910AFB7D5033D86 /* LatinPhonetics.swift in Sources */,
+				A56E209C63F7755ED942902B /* LessonSessionView.swift in Sources */,
+				F767BE1B9BAF878D918AA759 /* LessonsView.swift in Sources */,
+				06F12B5EA5C4D8498FDC3909 /* LoquiApp.swift in Sources */,
+				AC3E25DDFBF9EB35134A21CA /* Morphology.swift in Sources */,
+				8E32C161CE3F467E9CFE6ED8 /* PhrasesView.swift in Sources */,
+				4096A82A4462D2E14919BBDC /* ProgressStore.swift in Sources */,
+				EB84038DA65FEF8AAD9B4816 /* QuizBuilder.swift in Sources */,
+				6929963C6A50986953555BB1 /* ReaderView.swift in Sources */,
+				2294FE50224903C24A41F532 /* ReviewView.swift in Sources */,
+				C275B430F3E29F6EC7E52C0D /* SettingsView.swift in Sources */,
+				59675531FFCCD0EEC65EED48 /* SpeakPractice.swift in Sources */,
+				65859403514E3410CC0C684A /* Speaker.swift in Sources */,
+				E5A00514675003777B4B7F5A /* SpeechListener.swift in Sources */,
+				CEEEBE0CFC6DED3911081AA7 /* StaticTables.swift in Sources */,
+				C8E0C15BF379363731530CC8 /* TableFactory.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		653EFC92F19104F4AD5A1E22 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 229593CD2AA68FC64E371AD0 /* Loqui */;
+			targetProxy = 6E3624C5808EBD2534655811 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4796241F6FF6AD8087C9889B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.welshofer.loqui.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Loqui.app/Loqui";
+			};
+			name = Release;
+		};
+		7D0219DBAE11CCCA8458F12C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.welshofer.loqui.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Loqui.app/Loqui";
+			};
+			name = Debug;
+		};
+		9071005E1349BCAE088D5BBC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Loqui;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Loqui listens while you practice speaking Latin so it can give you feedback on your pronunciation.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Loqui uses speech recognition to compare what you say with the Latin you are practicing.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.welshofer.loqui;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A196B0F873C80815FD4B9D5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CCDABDB9CB8B6D76D6477678 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EEF73A31FD09292F9822F0A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Loqui;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Loqui listens while you practice speaking Latin so it can give you feedback on your pronunciation.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Loqui uses speech recognition to compare what you say with the Latin you are practicing.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.welshofer.loqui;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00B0DC79D9A77C9AD8148702 /* Build configuration list for PBXNativeTarget "Loqui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEF73A31FD09292F9822F0A9 /* Debug */,
+				9071005E1349BCAE088D5BBC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		77E72999178A1DE58DB1002B /* Build configuration list for PBXNativeTarget "LoquiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D0219DBAE11CCCA8458F12C /* Debug */,
+				4796241F6FF6AD8087C9889B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A4016D7A927B8D313F4AACC6 /* Build configuration list for PBXProject "Loqui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A196B0F873C80815FD4B9D5E /* Debug */,
+				CCDABDB9CB8B6D76D6477678 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D3DE983A1D11EC3D63F0F797 /* Project object */;
+}
