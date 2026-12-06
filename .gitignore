@@ -7,3 +7,4 @@ xcuserdata/
 tools/audio/models/
 tools/audio/out/
 __pycache__/
+tools/audio/corpus.json

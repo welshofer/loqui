@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		06F12B5EA5C4D8498FDC3909 /* LoquiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2ABDD65A4C0A26FE3C33D65 /* LoquiApp.swift */; };
+		21EE0A7D62D9CD015E325222 /* SpeechCorpus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59134E962E0A0A265CD3F81B /* SpeechCorpus.swift */; };
 		2294FE50224903C24A41F532 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A64BB90BCC520F4CCF8D288D /* ReviewView.swift */; };
 		4096A82A4462D2E14919BBDC /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F2582F54986EB5D840C49C /* ProgressStore.swift */; };
 		41F85E51E81B9371622663F8 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82719A631379287D14F85B85 /* HomeView.swift */; };
@@ -61,6 +62,7 @@
 		40F2582F54986EB5D840C49C /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
 		43E806D08F3390846FED1FCD /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		4FA7D2DD1DB47A78451A3F5C /* Loqui.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Loqui.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		59134E962E0A0A265CD3F81B /* SpeechCorpus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechCorpus.swift; sourceTree = "<group>"; };
 		70301D49E2B9EF3A40E691B7 /* lessons.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons.json; sourceTree = "<group>"; };
 		757B360501C344F2D59B54DF /* LoquiTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoquiTests.swift; sourceTree = "<group>"; };
 		816857DD53CFA83A306809DE /* Speaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Speaker.swift; sourceTree = "<group>"; };
@@ -103,6 +105,7 @@
 				0F7D32618CDA38873212B793 /* LatinPhonetics.swift */,
 				C165DFB54C1A8CE8A69FAB2D /* Morphology.swift */,
 				00E7FAFB2DEAC42A7C8A94D8 /* QuizBuilder.swift */,
+				59134E962E0A0A265CD3F81B /* SpeechCorpus.swift */,
 				828D534D2268C0F80D1C5816 /* StaticTables.swift */,
 				F24E0521CF548D7BCF8B4341 /* TableFactory.swift */,
 			);
@@ -314,6 +317,7 @@
 				C275B430F3E29F6EC7E52C0D /* SettingsView.swift in Sources */,
 				59675531FFCCD0EEC65EED48 /* SpeakPractice.swift in Sources */,
 				65859403514E3410CC0C684A /* Speaker.swift in Sources */,
+				21EE0A7D62D9CD015E325222 /* SpeechCorpus.swift in Sources */,
 				E5A00514675003777B4B7F5A /* SpeechListener.swift in Sources */,
 				CEEEBE0CFC6DED3911081AA7 /* StaticTables.swift in Sources */,
 				C8E0C15BF379363731530CC8 /* TableFactory.swift in Sources */,
