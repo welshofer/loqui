@@ -167,6 +167,21 @@ struct ContentTests {
         }
     }
 
+    /// Writes the speech corpus for tools/audio/build_audio.py when
+    /// TEST_RUNNER_LOQUI_CORPUS_OUT is set (xcodebuild passes it through as LOQUI_CORPUS_OUT).
+    @Test func speechCorpus() throws {
+        let texts = SpeechCorpus.all(content: content)
+        #expect(texts.count > 1000)
+        #expect(Set(texts.map(SpeechCorpus.key(for:))).count == texts.count, "key collision")
+        #expect(texts.contains("rēgem") && texts.contains("Salvē! Bonum māne."))
+        #expect(!texts.contains("who?"), "English cells must not be recorded")
+        if let out = ProcessInfo.processInfo.environment["LOQUI_CORPUS_OUT"] {
+            let entries = texts.map { ["text": $0, "key": SpeechCorpus.key(for: $0)] }
+            let data = try JSONSerialization.data(withJSONObject: entries, options: [.prettyPrinted, .sortedKeys])
+            try data.write(to: URL(fileURLWithPath: out))
+        }
+    }
+
     @Test func srsSchedules() {
         let c = CardState()
         let good = SRS.schedule(c, .good)

@@ -153,14 +153,18 @@ struct FormTableView: View {
                         Divider().gridCellUnsizedAxes(.horizontal)
                         GridRow {
                             Text(row.label).font(.subheadline).foregroundStyle(.secondary)
-                            ForEach(Array(row.cells.enumerated()), id: \.offset) { _, cell in
-                                Button {
-                                    if cell != "—" { speaker.speak(cell) }
-                                } label: {
-                                    LatinText(cell, font: .body)
-                                        .foregroundStyle(speaker.isSpeaking(cell) ? Color.accentColor : .primary)
+                            ForEach(Array(row.cells.enumerated()), id: \.offset) { i, cell in
+                                if i < table.columns.count, SpeechCorpus.nonLatinColumns.contains(table.columns[i]) {
+                                    Text(cell).font(.subheadline).foregroundStyle(.secondary)
+                                } else {
+                                    Button {
+                                        if cell != "—" { speaker.speak(cell) }
+                                    } label: {
+                                        LatinText(cell, font: .body)
+                                            .foregroundStyle(speaker.isSpeaking(cell) ? Color.accentColor : .primary)
+                                    }
+                                    .buttonStyle(.plain)
                                 }
-                                .buttonStyle(.plain)
                             }
                         }
                         .padding(.vertical, 7)

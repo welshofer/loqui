@@ -11,9 +11,9 @@ struct HomeView: View {
     private var greeting: (la: String, en: String) {
         let hour = Calendar.current.component(.hour, from: .now)
         switch hour {
-        case 5..<12: return ("Salvē! Bonum māne.", "Hello! Good morning.")
-        case 12..<18: return ("Salvē! Quid agis?", "Hello! How are you?")
-        default: return ("Salvē! Bonum vesperum.", "Hello! Good evening.")
+        case 5..<12: return (SpeechCorpus.greetings[0], "Hello! Good morning.")
+        case 12..<18: return (SpeechCorpus.greetings[1], "Hello! How are you?")
+        default: return (SpeechCorpus.greetings[2], "Hello! Good evening.")
         }
     }
 

@@ -38,9 +38,22 @@ VARIANTS = {
     "gemini-latin-f": ("it-it-advisor-5", "latin", "{pron}, natural conversational delivery"),
     "gemini-latin-plain": ("it-it-advisor-5", "latin", ""),
     "gemini-latin-brisk": ("it-it-advisor-5", "latin", "{pron}, natural brisk pace, matter-of-fact, like a native speaker talking to an adult"),
+    "gemini-latin-brisk-hint": ("it-it-advisor-5", "hint", "{pron}, natural brisk pace, matter-of-fact, like a native speaker talking to an adult"),
     "gemini-respell-f": ("it-it-advisor-5", "respell", ""),
     "gemini-respell-m": ("it-it-storyteller-1", "respell", ""),
 }
+
+def classical_hints(latin: str) -> str:
+    """Spell out Classical hard consonants so the model can't Italianize them:
+    c/g before e, i, y, ae, oe → k/gh, and ae → ai (Cicerō → Kikerō, Caesar → Kaisar)."""
+    import re as _re
+    def fix(m: "_re.Match") -> str:
+        c = m.group(1)
+        k = {"c": "k", "C": "K", "g": "gh", "G": "Gh"}[c]
+        return k
+    out = _re.sub(r"([cCgG])(?=[eiyēīȳEIYĒĪȲ]|ae|oe|Ae|Oe)", fix, latin)
+    return out.replace("ae", "ai").replace("Ae", "Ai")
+
 
 # Target speaking pace for the "-paced" copies, in seconds per syllable of speech.
 PACE = 0.19
@@ -82,14 +95,14 @@ def speak(client, model: str, voice: str, text: str, style: str) -> np.ndarray:
 def write_index(lines: list[str]) -> None:
     labels = {"apple": "Apple Alice (current)", "piper-paced": "Paola · paced",
               "gemini-latin-f": "Gemini · Latin (you liked)",
-              "gemini-latin-plain": "Gemini · Latin, no style", "gemini-latin-plain-paced": "Gemini · Latin, no style, paced",
-              "gemini-latin-brisk": "Gemini · Latin, brisk", "gemini-latin-brisk-paced": "Gemini · Latin, brisk, paced"}
+              "gemini-latin-brisk": "Gemini · Latin, brisk", "gemini-latin-brisk-hint": "Gemini · brisk, hard c/g spelled out (Classical)"}
     voices = [v for v in labels if (OUT / f"00-classical-{v}.m4a").exists()]
     rows = []
     for style in STYLES:
         rows.append(f"<tr><th colspan='{len(voices) + 1}' class='style'>{style.title()}</th></tr>")
         for k, line in enumerate(lines):
-            cells = "".join(f"<td><audio controls preload='none' src='{k:02d}-{style}-{v}.m4a'></audio></td>" for v in voices)
+            cells = "".join(f"<td><audio controls preload='none' src='{k:02d}-{style}-{v}.m4a'></audio></td>"
+                            if (OUT / f"{k:02d}-{style}-{v}.m4a").exists() else "<td></td>" for v in voices)
             rows.append(f"<tr><td><b>{html.escape(line)}</b><br><code>{html.escape(text_ipa(line, style))}</code></td>{cells}</tr>")
     head = "".join(f"<th>{labels[v]}</th>" for v in voices)
     (OUT / "index.html").write_text(f"""<!DOCTYPE html><meta charset="utf-8"><title>Loqui voice comparison</title>
@@ -146,7 +159,9 @@ def main() -> None:
                 paced = OUT / f"{k:02d}-{style}-{suffix}-paced.m4a"
                 if m4a.exists() and (paced.exists() or not args.paced):
                     continue
-                text = line if kind == "latin" else respelled[k]
+                if kind == "hint" and style != "classical":
+                    continue
+                text = {"latin": line, "hint": classical_hints(line)}.get(kind, respelled[k] if kind == "respell" else line)
                 audio = speak(client, args.model, voice, text, template.format(pron=PRON[style]))
                 save(audio, m4a)
                 if args.paced:

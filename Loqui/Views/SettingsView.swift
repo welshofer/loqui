@@ -13,7 +13,7 @@ struct SettingsView: View {
     @Environment(ProgressStore.self) private var progress
     @State private var confirmReset = false
 
-    private let sample = "Gallia est omnis dīvīsa in partēs trēs."
+    private let sample = SpeechCorpus.settingsSample
 
     var body: some View {
         Form {
