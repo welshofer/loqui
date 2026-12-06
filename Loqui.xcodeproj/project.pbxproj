@@ -241,6 +241,7 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					229593CD2AA68FC64E371AD0 = {
+						DevelopmentTeam = QGNJVQUKK7;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -371,6 +372,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGNJVQUKK7;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Loqui;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
@@ -527,6 +529,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGNJVQUKK7;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Loqui;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
