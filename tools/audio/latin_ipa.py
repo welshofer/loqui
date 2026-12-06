@@ -281,3 +281,16 @@ if __name__ == "__main__":
     style = sys.argv[1] if len(sys.argv) > 1 else "classical"
     for line in sys.stdin:
         print(text_ipa(line.strip(), style))
+
+
+def syllable_profile(text: str, style: str = "classical") -> tuple[int, int]:
+    """(syllables, long vowels) in a piece of Latin text."""
+    eccl = style.startswith("eccl")
+    syl = long = 0
+    for tok in TOKEN.findall(unicodedata.normalize("NFC", text)):
+        if tok[0].isalpha():
+            for s in syllabify(segments(tok, eccl)):
+                if s.nucleus is not None:
+                    syl += 1
+                    long += s.nucleus.long or s.nucleus.diph
+    return syl, long

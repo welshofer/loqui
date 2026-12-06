@@ -56,11 +56,22 @@ for style in STYLES:
         sf.write(wav, pad(audio, 22050), 22050)
         to_m4a(wav)
 
-# Kokoro-82M Italian voices, fed IPA directly.
+# Piper with controlled pacing (piper_render.py).
+from piper_render import Renderer
+
+paced = Renderer(str(HERE / "models/it_IT-paola-medium.onnx"))
+for style in STYLES:
+    for k, line in enumerate(lines):
+        wav = OUT / f"{k:02d}-{style}-piper-paced.wav"
+        sf.write(wav, paced.text(line, style), 22050)
+        to_m4a(wav)
+
+# Kokoro-82M Italian voices, fed IPA directly (set KOKORO=1 to include).
+import os
 from kokoro import KPipeline
 
-pipe = KPipeline(lang_code="i", repo_id="hexgrad/Kokoro-82M")
-for voice in ["if_sara", "im_nicola"]:
+pipe = KPipeline(lang_code="i", repo_id="hexgrad/Kokoro-82M") if os.environ.get("KOKORO") else None
+for voice in (["if_sara", "im_nicola"] if pipe else []):
     for style in STYLES:
         for k, line in enumerate(lines):
             ps = for_kokoro(text_ipa(line, style))
@@ -69,8 +80,8 @@ for voice in ["if_sara", "im_nicola"]:
             sf.write(wav, pad(audio, 24000), 24000)
             to_m4a(wav)
 
-voices = [("apple", "Apple Alice (current)"), ("piper-paola", "Piper · Paola"),
-          ("kokoro-sara", "Kokoro · Sara"), ("kokoro-nicola", "Kokoro · Nicola")]
+voices = [("apple", "Apple Alice (current)"), ("piper-paola", "Paola · before"),
+          ("piper-paced", "Paola · paced")]
 rows = []
 for style in STYLES:
     rows.append(f"<tr><th colspan='{len(voices) + 1}' class='style'>{style.title()}</th></tr>")
@@ -81,6 +92,6 @@ head = "".join(f"<th>{name}</th>" for _, name in voices)
 (OUT / "index.html").write_text(f"""<!DOCTYPE html><meta charset="utf-8"><title>Loqui voice comparison</title>
 <style>body{{font:15px -apple-system,sans-serif;margin:24px}}table{{border-collapse:collapse}}td,th{{padding:6px 10px;border-bottom:1px solid #ddd;text-align:left;vertical-align:middle}}
 .style{{font-size:20px;padding-top:24px}}code{{color:#a32f2e}}audio{{width:190px}}</style>
-<h1>Loqui voice comparison</h1><p>Same Latin, four voices. The open-source voices read the IPA shown under each line.</p>
+<h1>Loqui voice comparison</h1><p>Same Latin: the current Apple voice, Piper Paola as first rendered, and Paola with controlled pacing. Piper reads the IPA shown under each line.</p>
 <table><tr><th>Latin</th>{head}</tr>{''.join(rows)}</table>""")
 print(OUT / "index.html")
