@@ -20,26 +20,30 @@ import soundfile as sf
 from google import genai
 from google.genai import types
 
-from latin_ipa import text_ipa
+from latin_ipa import syllable_profile, text_ipa
 
 HERE = Path(__file__).parent
 OUT = HERE / "out" / "samples"
 STYLES = ["classical", "ecclesiastical"]
 
 # Gemini 3.8 TTS reads `text` verbatim, so delivery goes in speech_metadata.style.
-STYLE = {
-    "latin-classical": "Classical Latin with restored Roman pronunciation, read clearly and a little slowly, like a language teacher",
-    "latin-ecclesiastical": "Ecclesiastical Latin with Italian church pronunciation, read clearly and a little slowly, like a language teacher",
-    "respell": "read clearly and a little slowly, like a language teacher",
+PRON = {
+    "classical": "Classical Latin with restored Roman pronunciation",
+    "ecclesiastical": "Ecclesiastical Latin with Italian church pronunciation",
 }
 
-# Variants: (file suffix, voice, input). "latin" sends the macronized Latin;
-# "respell" sends the app's Italian respelling, which an Italian voice reads as Latin.
-VARIANTS = [
-    ("gemini-latin-f", "it-it-advisor-5", "latin"),
-    ("gemini-respell-f", "it-it-advisor-5", "respell"),
-    ("gemini-respell-m", "it-it-storyteller-1", "respell"),
-]
+# Variants: file suffix -> (voice, input, style template). "latin" sends the macronized
+# Latin; "respell" sends the app's Italian respelling, which an Italian voice reads as Latin.
+VARIANTS = {
+    "gemini-latin-f": ("it-it-advisor-5", "latin", "{pron}, natural conversational delivery"),
+    "gemini-latin-plain": ("it-it-advisor-5", "latin", ""),
+    "gemini-latin-brisk": ("it-it-advisor-5", "latin", "{pron}, natural brisk pace, matter-of-fact, like a native speaker talking to an adult"),
+    "gemini-respell-f": ("it-it-advisor-5", "respell", ""),
+    "gemini-respell-m": ("it-it-storyteller-1", "respell", ""),
+}
+
+# Target speaking pace for the "-paced" copies, in seconds per syllable of speech.
+PACE = 0.19
 
 
 def api_key() -> str:
@@ -59,7 +63,7 @@ def speak(client, model: str, voice: str, text: str, style: str) -> np.ndarray:
                 model=model,
                 input=[{"type": "user_input", "content": [{
                     "type": "text", "text": text,
-                    "annotations": [{"type": "speech_metadata", "style": style}],
+                    **({"annotations": [{"type": "speech_metadata", "style": style}]} if style else {}),
                 }]}],
                 response_format={"type": "audio"},
                 generation_config={"speech_config": [{"voice": voice}]},
@@ -76,9 +80,10 @@ def speak(client, model: str, voice: str, text: str, style: str) -> np.ndarray:
 
 
 def write_index(lines: list[str]) -> None:
-    labels = {"apple": "Apple Alice (current)", "piper-paola": "Paola · before", "piper-paced": "Paola · paced"}
-    labels.update({"gemini-latin-f": "Gemini · Latin text", "gemini-respell-f": "Gemini · respelled (F)",
-                   "gemini-respell-m": "Gemini · respelled (M)"})
+    labels = {"apple": "Apple Alice (current)", "piper-paced": "Paola · paced",
+              "gemini-latin-f": "Gemini · Latin (you liked)",
+              "gemini-latin-plain": "Gemini · Latin, no style", "gemini-latin-plain-paced": "Gemini · Latin, no style, paced",
+              "gemini-latin-brisk": "Gemini · Latin, brisk", "gemini-latin-brisk-paced": "Gemini · Latin, brisk, paced"}
     voices = [v for v in labels if (OUT / f"00-classical-{v}.m4a").exists()]
     rows = []
     for style in STYLES:
@@ -94,31 +99,58 @@ def write_index(lines: list[str]) -> None:
 <table><tr><th>Latin</th>{head}</tr>{''.join(rows)}</table>""")
 
 
+def pace(audio: np.ndarray, latin: str, style: str) -> np.ndarray:
+    """Time-stretch (pitch kept) so speech runs at PACE seconds per syllable."""
+    fr = 480
+    e = np.array([np.sqrt(np.mean(audio[i:i + fr] ** 2)) for i in range(0, len(audio) - fr, fr)])
+    speech = (e > 0.02 * e.max()).sum() * fr / 24000
+    syl, _ = syllable_profile(latin, style)
+    factor = float(np.clip(speech / (syl * PACE + 0.1), 0.75, 1.6))
+    chain = []
+    f = factor
+    while f > 2.0:          # atempo takes 0.5–2.0 per stage
+        chain.append("atempo=2.0"); f /= 2.0
+    chain.append(f"atempo={f:.4f}")
+    src = io.BytesIO(); sf.write(src, audio, 24000, format="WAV")
+    out = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "wav", "-i", "pipe:0", "-af", ",".join(chain), "-f", "wav", "pipe:1"],
+                         input=src.getvalue(), capture_output=True, check=True).stdout
+    return sf.read(io.BytesIO(out), dtype="float32")[0]
+
+
+def save(audio: np.ndarray, m4a: Path) -> None:
+    audio = np.concatenate([np.zeros(3600, dtype=np.float32), audio, np.zeros(6000, dtype=np.float32)])
+    wav = m4a.with_suffix(".wav")
+    sf.write(wav, audio, 24000)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-c:a", "aac", "-b:a", "64k", str(m4a)], check=True)
+    wav.unlink()
+    print(" ", m4a.name, flush=True)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="gemini-3.8-flash-tts")
+    ap.add_argument("--only", help="comma-separated variant suffixes to render")
+    ap.add_argument("--paced", action="store_true", help="also write a -paced copy of each clip")
     args = ap.parse_args()
+    chosen = args.only.split(",") if args.only else list(VARIANTS)
     client = genai.Client(api_key=api_key(), http_options={"api_version": "v1beta"})
     lines = [l.strip() for l in (HERE / "samples.txt").read_text().splitlines() if l.strip()]
     OUT.mkdir(parents=True, exist_ok=True)
     for style in STYLES:
         respelled = subprocess.run([str(HERE / ".venv/respell"), style], input="\n".join(lines) + "\n",
                                    capture_output=True, text=True, check=True).stdout.splitlines()
-        for suffix, voice, kind in VARIANTS:
+        for suffix in chosen:
+            voice, kind, template = VARIANTS[suffix]
             for k, line in enumerate(lines):
                 m4a = OUT / f"{k:02d}-{style}-{suffix}.m4a"
-                if m4a.exists():
+                paced = OUT / f"{k:02d}-{style}-{suffix}-paced.m4a"
+                if m4a.exists() and (paced.exists() or not args.paced):
                     continue
-                if kind == "latin":
-                    audio = speak(client, args.model, voice, line, STYLE[f"latin-{style}"])
-                else:
-                    audio = speak(client, args.model, voice, respelled[k], STYLE["respell"])
-                audio = np.concatenate([np.zeros(3600, dtype=np.float32), audio, np.zeros(6000, dtype=np.float32)])
-                wav = m4a.with_suffix(".wav")
-                sf.write(wav, audio, 24000)
-                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-c:a", "aac", "-b:a", "64k", str(m4a)], check=True)
-                wav.unlink()
-                print(" ", m4a.name, flush=True)
+                text = line if kind == "latin" else respelled[k]
+                audio = speak(client, args.model, voice, text, template.format(pron=PRON[style]))
+                save(audio, m4a)
+                if args.paced:
+                    save(pace(audio, line, style), paced)
     write_index(lines)
     print(OUT / "index.html")
 
