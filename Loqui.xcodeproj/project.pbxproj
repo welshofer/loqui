@@ -29,6 +29,7 @@
 		C8E0C15BF379363731530CC8 /* TableFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24E0521CF548D7BCF8B4341 /* TableFactory.swift */; };
 		CD9549D40910AFB7D5033D86 /* LatinPhonetics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7D32618CDA38873212B793 /* LatinPhonetics.swift */; };
 		CEEEBE0CFC6DED3911081AA7 /* StaticTables.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828D534D2268C0F80D1C5816 /* StaticTables.swift */; };
+		D59C12DB82348F5B1A1FAC15 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 43E806D08F3390846FED1FCD /* PrivacyInfo.xcprivacy */; };
 		D96BFA8D10E6EC47D75316F0 /* LoquiTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757B360501C344F2D59B54DF /* LoquiTests.swift */; };
 		E5A00514675003777B4B7F5A /* SpeechListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EF625ABFBD3EDFB1A39D733 /* SpeechListener.swift */; };
 		EB84038DA65FEF8AAD9B4816 /* QuizBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E7FAFB2DEAC42A7C8A94D8 /* QuizBuilder.swift */; };
@@ -58,6 +59,7 @@
 		3E395A633EA558AB3F4DD76A /* ExerciseViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseViews.swift; sourceTree = "<group>"; };
 		3FF52B59C2D02AC52FABC08B /* Content.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Content.swift; sourceTree = "<group>"; };
 		40F2582F54986EB5D840C49C /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		43E806D08F3390846FED1FCD /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		4FA7D2DD1DB47A78451A3F5C /* Loqui.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Loqui.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		70301D49E2B9EF3A40E691B7 /* lessons.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lessons.json; sourceTree = "<group>"; };
 		757B360501C344F2D59B54DF /* LoquiTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoquiTests.swift; sourceTree = "<group>"; };
@@ -131,6 +133,7 @@
 			children = (
 				70301D49E2B9EF3A40E691B7 /* lessons.json */,
 				C8D998A14685580DAC3ACA95 /* phrases.json */,
+				43E806D08F3390846FED1FCD /* PrivacyInfo.xcprivacy */,
 				B50DCFF390EB6926B0ADBA38 /* readings.json */,
 				33EEDDE162907424E71595B5 /* vocab.json */,
 			);
@@ -268,6 +271,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				F395704C65C80818ADD180B0 /* Assets.xcassets in Resources */,
+				D59C12DB82348F5B1A1FAC15 /* PrivacyInfo.xcprivacy in Resources */,
 				8DBBB853A17D2298C330A1F5 /* lessons.json in Resources */,
 				601F8448A66556A0B11F5ED7 /* phrases.json in Resources */,
 				F0D69D3599976F66CD7E8059 /* readings.json in Resources */,
@@ -369,6 +373,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Loqui;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Loqui listens while you practice speaking Latin so it can give you feedback on your pronunciation.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Loqui uses speech recognition to compare what you say with the Latin you are practicing.";
@@ -524,6 +529,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Loqui;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Loqui listens while you practice speaking Latin so it can give you feedback on your pronunciation.";
 				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Loqui uses speech recognition to compare what you say with the Latin you are practicing.";

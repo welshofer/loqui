@@ -36,6 +36,14 @@ struct SpeakPracticePanel: View {
             if state == .finished { evaluate() }
         }
         .onDisappear { listener.reset() }
+        #if DEBUG
+        // Screenshots: `-DemoHeard "..."` shows a score as if that had been heard.
+        .task {
+            if let heard = UserDefaults.standard.string(forKey: "DemoHeard") {
+                result = LatinPhonetics.score(target: latin, heard: heard)
+            }
+        }
+        #endif
     }
 
     private var micButton: some View {

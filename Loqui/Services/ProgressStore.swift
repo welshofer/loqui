@@ -185,4 +185,32 @@ final class ProgressStore {
         data = ProgressData()
         save()
     }
+
+    #if DEBUG
+    /// Sample progress for App Store screenshots (`-DemoData YES`). Not saved.
+    func loadDemoData(lessonWords: [Int: [String]]) {
+        var d = ProgressData()
+        for lesson in 1...6 { d.lessonScores[lesson] = [100, 92, 96, 88, 100, 94][lesson - 1] }
+        let pattern = [30, 45, 30, 60, 35, 30, 50, 40, 30, 55, 30, 45, 0]
+        for (daysAgo, xp) in pattern.enumerated() where xp > 0 || daysAgo == 0 {
+            let day = Calendar.current.date(byAdding: .day, value: -daysAgo, to: .now) ?? .now
+            d.dailyXP[Self.dayKey(day)] = daysAgo == 0 ? 20 : xp
+        }
+        d.dailyXP.removeValue(forKey: Self.dayKey(Calendar.current.date(byAdding: .day, value: -12, to: .now) ?? .now))
+        var n = 0
+        for lesson in 1...6 {
+            for id in lessonWords[lesson] ?? [] {
+                var card = CardState()
+                card.reps = 2
+                card.interval = Double(3 + n % 9)
+                card.due = n % 4 == 0 ? Date.now.addingTimeInterval(-3_600) : Date.now.addingTimeInterval(Double(1 + n % 9) * 86_400)
+                d.cards[id] = card
+                n += 1
+            }
+        }
+        d.xp = d.dailyXP.values.reduce(0, +) + 640
+        d.spokenCount = 48
+        data = d
+    }
+    #endif
 }

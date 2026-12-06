@@ -51,6 +51,9 @@ final class SpeechListener {
             req.shouldReportPartialResults = true
             req.contextualStrings = hints.map(LatinPhonetics.stripMacrons)
             req.taskHint = .dictation
+            req.addsPunctuation = false
+            // Keep the learner's voice on the device whenever the device can do it.
+            if recognizer.supportsOnDeviceRecognition { req.requiresOnDeviceRecognition = true }
             request = req
 
             guard Self.installTap(on: engine.inputNode, request: req) else {

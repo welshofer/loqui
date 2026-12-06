@@ -69,6 +69,13 @@ struct LessonSessionView: View {
             if queue.isEmpty {
                 queue = QuizBuilder.exercises(for: lesson, content: content)
                 originalCount = queue.count
+                #if DEBUG
+                // Screenshots: `-UIExercise build` starts with the first exercise of that kind.
+                if let kind = UserDefaults.standard.string(forKey: "UIExercise"),
+                   let i = queue.firstIndex(where: { String(describing: $0.kind).hasPrefix(kind) }) {
+                    queue.insert(queue.remove(at: i), at: 0)
+                }
+                #endif
             }
         }
     }

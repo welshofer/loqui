@@ -150,8 +150,10 @@ extension View {
 /// opens that screen at launch, for screenshots and quick checks.
 private struct DebugLaunchScreen: ViewModifier {
     @Environment(ContentStore.self) private var content
+    @Environment(ProgressStore.self) private var progress
     @State private var sheet: SheetItem?
     @State private var practice: Lesson?
+    @State private var speak: Phrase?
 
     struct SheetItem: Identifiable {
         let id = UUID()
@@ -161,6 +163,9 @@ private struct DebugLaunchScreen: ViewModifier {
     func body(content view: Content) -> some View {
         view
             .task {
+                if UserDefaults.standard.bool(forKey: "DemoData") {
+                    progress.loadDemoData(lessonWords: Dictionary(grouping: content.words, by: \.lesson).mapValues { $0.map(\.id) })
+                }
                 guard let spec = UserDefaults.standard.string(forKey: "UIScreen") else { return }
                 let parts = spec.split(separator: ":").map(String.init)
                 guard parts.count == 2 else { return }
@@ -172,13 +177,15 @@ private struct DebugLaunchScreen: ViewModifier {
                 case "reading": if let r = content.readings.first(where: { $0.id == arg }) { sheet = .init(view: AnyView(ReaderTextView(reading: r))) }
                 case "grammar": if let t = GrammarTopic.all.first(where: { $0.id == arg }) { sheet = .init(view: AnyView(GrammarTopicView(topic: t))) }
                 case "review": sheet = .init(view: AnyView(ReviewView()))
+                case "speak": if let p = content.phrases.first(where: { $0.id == arg }) { speak = p }
                 default: break
                 }
             }
-            .sheet(item: $sheet) { item in
+            .fullScreenCover(item: $sheet) { item in
                 NavigationStack { item.view.withAppDestinations() }
             }
             .fullScreenCover(item: $practice) { LessonSessionView(lesson: $0) }
+            .fullScreenCover(item: $speak) { SpeakPracticeSheet(latin: $0.la, english: $0.en) }
     }
 }
 #endif
