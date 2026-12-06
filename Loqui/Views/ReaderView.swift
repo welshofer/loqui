@@ -53,7 +53,7 @@ struct ReaderTextView: View {
     @State private var showTranslation = false
     @State private var lookup: LookupToken?
     @State private var practiceLine: Sentence?
-    @AppStorage(SettingsKey.pronunciation) private var pronunciation = LatinPronunciation.classical.rawValue
+    @AppStorage(SettingsKey.pronunciation) private var pronunciation = LatinPronunciation.ecclesiastical.rawValue
 
     var body: some View {
         ScrollView {

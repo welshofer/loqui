@@ -1,7 +1,7 @@
 import Foundation
 
 enum LatinPronunciation: String, CaseIterable, Identifiable {
-    case classical, ecclesiastical
+    case ecclesiastical, classical   // Church Latin first: it is the default
     var id: String { rawValue }
 
     var title: String {
@@ -14,7 +14,7 @@ enum LatinPronunciation: String, CaseIterable, Identifiable {
     var detail: String {
         switch self {
         case .classical: "Restored pronunciation of Cicero and Caesar: c and g always hard, v like English w, ae like “eye”. Kaisar, weni widi wiki."
-        case .ecclesiastical: "Italianate Church Latin, used in the Vatican and choral music: c before e/i like “ch”, ae like “eh”. Chaysar, veni vidi vichi."
+        case .ecclesiastical: "Italianate Church Latin, used in the Vatican and choral music: c before e/i like “ch”, ae like “eh”, v as in English. Cheh-zar, veni vidi vichi."
         }
     }
 }

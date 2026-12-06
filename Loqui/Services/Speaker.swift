@@ -12,7 +12,7 @@ enum SettingsKey {
 
     static func registerDefaults() {
         UserDefaults.standard.register(defaults: [
-            pronunciation: LatinPronunciation.classical.rawValue,
+            pronunciation: LatinPronunciation.ecclesiastical.rawValue,
             speechRate: 0.9,
             markStress: true,
             showMacrons: true,
@@ -72,7 +72,7 @@ final class Speaker: NSObject, AVSpeechSynthesizerDelegate {
 
     private func enqueue(_ latin: String, index: Int?, slow: Bool, pause: TimeInterval = 0) {
         let defaults = UserDefaults.standard
-        let style = LatinPronunciation(rawValue: defaults.string(forKey: SettingsKey.pronunciation) ?? "") ?? .classical
+        let style = LatinPronunciation(rawValue: defaults.string(forKey: SettingsKey.pronunciation) ?? "") ?? .ecclesiastical
         let spoken = LatinPhonetics.spokenForm(latin, style: style, markStress: defaults.bool(forKey: SettingsKey.markStress))
         let utterance = AVSpeechUtterance(string: spoken)
         utterance.voice = Self.preferredVoice()

@@ -2,7 +2,7 @@ import AVFoundation
 import SwiftUI
 
 struct SettingsView: View {
-    @AppStorage(SettingsKey.pronunciation) private var pronunciation = LatinPronunciation.classical.rawValue
+    @AppStorage(SettingsKey.pronunciation) private var pronunciation = LatinPronunciation.ecclesiastical.rawValue
     @AppStorage(SettingsKey.speechRate) private var rate = 0.9
     @AppStorage(SettingsKey.voiceID) private var voiceID = ""
     @AppStorage(SettingsKey.markStress) private var markStress = true

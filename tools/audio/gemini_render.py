@@ -38,6 +38,8 @@ VARIANTS = {
     "gemini-latin-f": ("it-it-advisor-5", "latin", "{pron}, natural conversational delivery"),
     "gemini-latin-plain": ("it-it-advisor-5", "latin", ""),
     "gemini-latin-brisk": ("it-it-advisor-5", "latin", "{pron}, natural brisk pace, matter-of-fact, like a native speaker talking to an adult"),
+    "gemini-designed": ("voice_34mxuny9xng8", "hint+", "{pron}, natural brisk pace, matter-of-fact, like a native speaker talking to an adult"),
+    "gemini-kore": ("Kore", "hint+", "{pron}, natural brisk pace, matter-of-fact, like a native speaker talking to an adult"),
     "gemini-latin-brisk-hint": ("it-it-advisor-5", "hint", "{pron}, natural brisk pace, matter-of-fact, like a native speaker talking to an adult"),
     "gemini-respell-f": ("it-it-advisor-5", "respell", ""),
     "gemini-respell-m": ("it-it-storyteller-1", "respell", ""),
@@ -95,7 +97,8 @@ def speak(client, model: str, voice: str, text: str, style: str) -> np.ndarray:
 def write_index(lines: list[str]) -> None:
     labels = {"apple": "Apple Alice (current)", "piper-paced": "Paola · paced",
               "gemini-latin-f": "Gemini · Latin (you liked)",
-              "gemini-latin-brisk": "Gemini · Latin, brisk", "gemini-latin-brisk-hint": "Gemini · brisk, hard c/g spelled out (Classical)"}
+              "gemini-latin-brisk": "Gemini · Latin, brisk", "gemini-latin-brisk-hint": "Gemini · brisk, hard c/g spelled out (Classical)",
+              "gemini-designed": "Gemini · designed voice", "gemini-kore": "Gemini · Kore"}
     voices = [v for v in labels if (OUT / f"00-classical-{v}.m4a").exists()]
     rows = []
     for style in STYLES:
@@ -161,6 +164,8 @@ def main() -> None:
                     continue
                 if kind == "hint" and style != "classical":
                     continue
+                if kind == "hint+":   # hints for Classical, plain Latin for Church
+                    kind = "hint" if style == "classical" else "latin"
                 text = {"latin": line, "hint": classical_hints(line)}.get(kind, respelled[k] if kind == "respell" else line)
                 audio = speak(client, args.model, voice, text, template.format(pron=PRON[style]))
                 save(audio, m4a)

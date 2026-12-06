@@ -154,7 +154,7 @@ struct GrammarTopicView: View {
 }
 
 struct PronunciationGuideView: View {
-    @AppStorage(SettingsKey.pronunciation) private var pronunciation = LatinPronunciation.classical.rawValue
+    @AppStorage(SettingsKey.pronunciation) private var pronunciation = LatinPronunciation.ecclesiastical.rawValue
 
     private struct Sound: Identifiable {
         let letter: String
